@@ -18,8 +18,8 @@
       "file": "01.json",
       "title_nl": "Hoofdstuk I",
       "title_en": "Section I",
-      "n": 1,
-      "pairs": 1
+      "n": 7,
+      "pairs": 7
     },
     {
       "i": 1,
@@ -27,8 +27,8 @@
       "file": "02.json",
       "title_nl": "Hoofdstuk II",
       "title_en": "Section II",
-      "n": 2,
-      "pairs": 2
+      "n": 6,
+      "pairs": 6
     },
     {
       "i": 2,
@@ -36,8 +36,8 @@
       "file": "03.json",
       "title_nl": "Hoofdstuk III",
       "title_en": "Section III",
-      "n": 1,
-      "pairs": 1
+      "n": 6,
+      "pairs": 6
     },
     {
       "i": 3,
@@ -45,8 +45,8 @@
       "file": "04.json",
       "title_nl": "Hoofdstuk IV",
       "title_en": "Section IV",
-      "n": 2,
-      "pairs": 2
+      "n": 5,
+      "pairs": 5
     },
     {
       "i": 4,
@@ -54,8 +54,8 @@
       "file": "05.json",
       "title_nl": "Hoofdstuk V",
       "title_en": "Section V",
-      "n": 2,
-      "pairs": 2
+      "n": 3,
+      "pairs": 3
     },
     {
       "i": 5,
@@ -63,8 +63,8 @@
       "file": "06.json",
       "title_nl": "Hoofdstuk VI",
       "title_en": "Section VI",
-      "n": 1,
-      "pairs": 1
+      "n": 11,
+      "pairs": 11
     },
     {
       "i": 6,
@@ -72,8 +72,8 @@
       "file": "07.json",
       "title_nl": "Hoofdstuk VII",
       "title_en": "Section VII",
-      "n": 3,
-      "pairs": 3
+      "n": 7,
+      "pairs": 7
     },
     {
       "i": 7,
@@ -81,8 +81,8 @@
       "file": "08.json",
       "title_nl": "Hoofdstuk IX",
       "title_en": "Section IX",
-      "n": 1,
-      "pairs": 1
+      "n": 11,
+      "pairs": 11
     },
     {
       "i": 8,
@@ -90,8 +90,8 @@
       "file": "09.json",
       "title_nl": "Hoofdstuk X",
       "title_en": "Section X",
-      "n": 1,
-      "pairs": 1
+      "n": 3,
+      "pairs": 3
     },
     {
       "i": 9,
@@ -99,8 +99,8 @@
       "file": "10.json",
       "title_nl": "Hoofdstuk XI",
       "title_en": "Section XI",
-      "n": 2,
-      "pairs": 2
+      "n": 7,
+      "pairs": 7
     },
     {
       "i": 10,
@@ -108,8 +108,8 @@
       "file": "11.json",
       "title_nl": "Hoofdstuk XII",
       "title_en": "Section XII",
-      "n": 2,
-      "pairs": 2
+      "n": 4,
+      "pairs": 4
     },
     {
       "i": 11,
@@ -117,8 +117,8 @@
       "file": "12.json",
       "title_nl": "Hoofdstuk XIII",
       "title_en": "Section XIII",
-      "n": 5,
-      "pairs": 5
+      "n": 9,
+      "pairs": 9
     },
     {
       "i": 12,
@@ -126,8 +126,8 @@
       "file": "13.json",
       "title_nl": "Hoofdstuk XIV",
       "title_en": "Section XIV",
-      "n": 3,
-      "pairs": 3
+      "n": 7,
+      "pairs": 7
     },
     {
       "i": 13,
@@ -135,8 +135,8 @@
       "file": "14.json",
       "title_nl": "Hoofdstuk XV",
       "title_en": "Section XV",
-      "n": 4,
-      "pairs": 4
+      "n": 12,
+      "pairs": 12
     },
     {
       "i": 14,
@@ -144,8 +144,8 @@
       "file": "15.json",
       "title_nl": "Hoofdstuk XVI",
       "title_en": "Section XVI",
-      "n": 2,
-      "pairs": 2
+      "n": 4,
+      "pairs": 4
     },
     {
       "i": 15,
@@ -153,8 +153,8 @@
       "file": "16.json",
       "title_nl": "Hoofdstuk XVII",
       "title_en": "Section XVII",
-      "n": 2,
-      "pairs": 2
+      "n": 9,
+      "pairs": 9
     },
     {
       "i": 16,
@@ -162,8 +162,8 @@
       "file": "17.json",
       "title_nl": "Hoofdstuk XVIII",
       "title_en": "Section XVIII",
-      "n": 1,
-      "pairs": 1
+      "n": 8,
+      "pairs": 8
     },
     {
       "i": 17,
@@ -171,8 +171,8 @@
       "file": "18.json",
       "title_nl": "Hoofdstuk XIX",
       "title_en": "Section XIX",
-      "n": 3,
-      "pairs": 3
+      "n": 7,
+      "pairs": 7
     },
     {
       "i": 18,
@@ -180,8 +180,8 @@
       "file": "19.json",
       "title_nl": "Hoofdstuk XX",
       "title_en": "Section XX",
-      "n": 2,
-      "pairs": 2
+      "n": 4,
+      "pairs": 4
     },
     {
       "i": 19,
@@ -189,8 +189,8 @@
       "file": "20.json",
       "title_nl": "Hoofdstuk XXI",
       "title_en": "Section XXI",
-      "n": 1,
-      "pairs": 1
+      "n": 10,
+      "pairs": 10
     },
     {
       "i": 20,
@@ -198,8 +198,8 @@
       "file": "21.json",
       "title_nl": "Hoofdstuk XXII",
       "title_en": "Section XXII",
-      "n": 1,
-      "pairs": 1
+      "n": 7,
+      "pairs": 7
     },
     {
       "i": 21,
@@ -207,8 +207,8 @@
       "file": "22.json",
       "title_nl": "Hoofdstuk XXIII",
       "title_en": "Section XXIII",
-      "n": 1,
-      "pairs": 1
+      "n": 7,
+      "pairs": 7
     },
     {
       "i": 22,
@@ -216,8 +216,8 @@
       "file": "23.json",
       "title_nl": "Hoofdstuk XXIV",
       "title_en": "Section XXIV",
-      "n": 6,
-      "pairs": 6
+      "n": 8,
+      "pairs": 8
     },
     {
       "i": 23,
@@ -225,8 +225,8 @@
       "file": "24.json",
       "title_nl": "Hoofdstuk XXV",
       "title_en": "Section XXV",
-      "n": 2,
-      "pairs": 2
+      "n": 5,
+      "pairs": 5
     },
     {
       "i": 24,
@@ -234,8 +234,8 @@
       "file": "25.json",
       "title_nl": "Hoofdstuk XXVI",
       "title_en": "Section XXVI",
-      "n": 3,
-      "pairs": 3
+      "n": 5,
+      "pairs": 5
     },
     {
       "i": 25,
@@ -243,8 +243,8 @@
       "file": "26.json",
       "title_nl": "Hoofdstuk XXVII",
       "title_en": "Section XXVII",
-      "n": 2,
-      "pairs": 2
+      "n": 4,
+      "pairs": 4
     },
     {
       "i": 26,
@@ -252,8 +252,8 @@
       "file": "27.json",
       "title_nl": "Hoofdstuk XXVIII",
       "title_en": "Section XXVIII",
-      "n": 2,
-      "pairs": 2
+      "n": 6,
+      "pairs": 6
     },
     {
       "i": 27,
@@ -261,8 +261,8 @@
       "file": "28.json",
       "title_nl": "Hoofdstuk XXIX",
       "title_en": "Section XXIX",
-      "n": 5,
-      "pairs": 5
+      "n": 13,
+      "pairs": 13
     },
     {
       "i": 28,
@@ -270,8 +270,8 @@
       "file": "29.json",
       "title_nl": "Hoofdstuk XXX",
       "title_en": "Section XXX",
-      "n": 3,
-      "pairs": 3
+      "n": 8,
+      "pairs": 8
     },
     {
       "i": 29,
@@ -279,8 +279,8 @@
       "file": "30.json",
       "title_nl": "Hoofdstuk XXXI",
       "title_en": "Section XXXI",
-      "n": 3,
-      "pairs": 3
+      "n": 9,
+      "pairs": 9
     },
     {
       "i": 30,
@@ -288,8 +288,8 @@
       "file": "31.json",
       "title_nl": "Hoofdstuk XXXII",
       "title_en": "Section XXXII",
-      "n": 2,
-      "pairs": 2
+      "n": 7,
+      "pairs": 7
     },
     {
       "i": 31,
@@ -297,8 +297,8 @@
       "file": "32.json",
       "title_nl": "Hoofdstuk XXXIII",
       "title_en": "Section XXXIII",
-      "n": 3,
-      "pairs": 3
+      "n": 6,
+      "pairs": 6
     },
     {
       "i": 32,
@@ -306,8 +306,8 @@
       "file": "33.json",
       "title_nl": "Hoofdstuk XXXIV",
       "title_en": "Section XXXIV",
-      "n": 1,
-      "pairs": 1
+      "n": 5,
+      "pairs": 5
     },
     {
       "i": 33,
@@ -315,8 +315,8 @@
       "file": "34.json",
       "title_nl": "Hoofdstuk XXXV",
       "title_en": "Section XXXV",
-      "n": 1,
-      "pairs": 1
+      "n": 9,
+      "pairs": 9
     },
     {
       "i": 34,
@@ -324,8 +324,8 @@
       "file": "35.json",
       "title_nl": "Hoofdstuk XXXVI",
       "title_en": "Section XXXVI",
-      "n": 2,
-      "pairs": 2
+      "n": 8,
+      "pairs": 8
     },
     {
       "i": 35,
@@ -333,8 +333,8 @@
       "file": "36.json",
       "title_nl": "Hoofdstuk XXXVII",
       "title_en": "Section XXXVII",
-      "n": 1,
-      "pairs": 1
+      "n": 11,
+      "pairs": 11
     },
     {
       "i": 36,
@@ -342,8 +342,8 @@
       "file": "37.json",
       "title_nl": "Hoofdstuk XXXVIII",
       "title_en": "Section XXXVIII",
-      "n": 2,
-      "pairs": 2
+      "n": 8,
+      "pairs": 8
     },
     {
       "i": 37,
@@ -351,8 +351,8 @@
       "file": "38.json",
       "title_nl": "Hoofdstuk XXXIX",
       "title_en": "Section XXXIX",
-      "n": 2,
-      "pairs": 2
+      "n": 10,
+      "pairs": 10
     },
     {
       "i": 38,
@@ -360,8 +360,8 @@
       "file": "39.json",
       "title_nl": "Hoofdstuk XL",
       "title_en": "Section XL",
-      "n": 7,
-      "pairs": 7
+      "n": 8,
+      "pairs": 8
     },
     {
       "i": 39,
@@ -369,8 +369,8 @@
       "file": "40.json",
       "title_nl": "Hoofdstuk XLI",
       "title_en": "Section XLI",
-      "n": 2,
-      "pairs": 2
+      "n": 9,
+      "pairs": 9
     },
     {
       "i": 40,
@@ -378,8 +378,8 @@
       "file": "41.json",
       "title_nl": "Hoofdstuk XLII",
       "title_en": "Section XLII",
-      "n": 3,
-      "pairs": 3
+      "n": 7,
+      "pairs": 7
     },
     {
       "i": 41,
@@ -387,8 +387,8 @@
       "file": "42.json",
       "title_nl": "Hoofdstuk XLIII",
       "title_en": "Section XLIII",
-      "n": 1,
-      "pairs": 1
+      "n": 7,
+      "pairs": 7
     },
     {
       "i": 42,
@@ -396,8 +396,8 @@
       "file": "43.json",
       "title_nl": "Hoofdstuk XLIV",
       "title_en": "Section XLIV",
-      "n": 4,
-      "pairs": 4
+      "n": 5,
+      "pairs": 5
     },
     {
       "i": 43,
@@ -405,8 +405,8 @@
       "file": "44.json",
       "title_nl": "Hoofdstuk XLV",
       "title_en": "Section XLV",
-      "n": 7,
-      "pairs": 7
+      "n": 9,
+      "pairs": 9
     },
     {
       "i": 44,
@@ -414,8 +414,8 @@
       "file": "45.json",
       "title_nl": "Hoofdstuk XLVI",
       "title_en": "Section XLVI",
-      "n": 1,
-      "pairs": 1
+      "n": 5,
+      "pairs": 5
     },
     {
       "i": 45,
@@ -423,8 +423,8 @@
       "file": "46.json",
       "title_nl": "Hoofdstuk XLVII",
       "title_en": "Section XLVII",
-      "n": 2,
-      "pairs": 2
+      "n": 5,
+      "pairs": 5
     },
     {
       "i": 46,
@@ -432,8 +432,8 @@
       "file": "47.json",
       "title_nl": "Hoofdstuk XLVIII",
       "title_en": "Section XLVIII",
-      "n": 4,
-      "pairs": 4
+      "n": 16,
+      "pairs": 16
     },
     {
       "i": 47,
@@ -441,8 +441,8 @@
       "file": "48.json",
       "title_nl": "Hoofdstuk XLIX",
       "title_en": "Section XLIX",
-      "n": 4,
-      "pairs": 4
+      "n": 9,
+      "pairs": 9
     },
     {
       "i": 48,
@@ -450,8 +450,8 @@
       "file": "49.json",
       "title_nl": "Hoofdstuk L",
       "title_en": "Section L",
-      "n": 6,
-      "pairs": 6
+      "n": 12,
+      "pairs": 12
     },
     {
       "i": 49,
@@ -459,8 +459,8 @@
       "file": "50.json",
       "title_nl": "Hoofdstuk LI",
       "title_en": "Section LI",
-      "n": 1,
-      "pairs": 1
+      "n": 3,
+      "pairs": 3
     },
     {
       "i": 50,
@@ -468,8 +468,8 @@
       "file": "51.json",
       "title_nl": "Hoofdstuk LII",
       "title_en": "Section LII",
-      "n": 3,
-      "pairs": 3
+      "n": 8,
+      "pairs": 8
     },
     {
       "i": 51,
@@ -477,8 +477,8 @@
       "file": "52.json",
       "title_nl": "Hoofdstuk LIII",
       "title_en": "Section LIII",
-      "n": 7,
-      "pairs": 7
+      "n": 29,
+      "pairs": 29
     },
     {
       "i": 52,
@@ -486,8 +486,8 @@
       "file": "53.json",
       "title_nl": "Hoofdstuk LIV",
       "title_en": "Section LIV",
-      "n": 13,
-      "pairs": 13
+      "n": 30,
+      "pairs": 30
     },
     {
       "i": 53,
@@ -495,8 +495,8 @@
       "file": "54.json",
       "title_nl": "Hoofdstuk LV",
       "title_en": "Section LV",
-      "n": 1,
-      "pairs": 1
+      "n": 6,
+      "pairs": 6
     },
     {
       "i": 54,
@@ -504,8 +504,8 @@
       "file": "55.json",
       "title_nl": "Hoofdstuk LVI",
       "title_en": "Section LVI",
-      "n": 2,
-      "pairs": 2
+      "n": 6,
+      "pairs": 6
     },
     {
       "i": 55,
@@ -513,8 +513,8 @@
       "file": "56.json",
       "title_nl": "Hoofdstuk LVII",
       "title_en": "Section LVII",
-      "n": 1,
-      "pairs": 1
+      "n": 9,
+      "pairs": 9
     },
     {
       "i": 56,
@@ -522,8 +522,8 @@
       "file": "57.json",
       "title_nl": "Hoofdstuk LVIII",
       "title_en": "Section LVIII",
-      "n": 2,
-      "pairs": 2
+      "n": 6,
+      "pairs": 6
     },
     {
       "i": 57,
@@ -531,8 +531,8 @@
       "file": "58.json",
       "title_nl": "Hoofdstuk LIX",
       "title_en": "Section LIX",
-      "n": 3,
-      "pairs": 3
+      "n": 10,
+      "pairs": 10
     },
     {
       "i": 58,
@@ -540,8 +540,8 @@
       "file": "59.json",
       "title_nl": "Hoofdstuk LX",
       "title_en": "Section LX",
-      "n": 5,
-      "pairs": 5
+      "n": 7,
+      "pairs": 7
     },
     {
       "i": 59,
@@ -549,8 +549,8 @@
       "file": "60.json",
       "title_nl": "Hoofdstuk LXI",
       "title_en": "Section LXI",
-      "n": 2,
-      "pairs": 2
+      "n": 7,
+      "pairs": 7
     },
     {
       "i": 60,
@@ -558,8 +558,8 @@
       "file": "61.json",
       "title_nl": "Hoofdstuk LXII",
       "title_en": "Section LXII",
-      "n": 2,
-      "pairs": 2
+      "n": 4,
+      "pairs": 4
     },
     {
       "i": 61,
@@ -567,8 +567,8 @@
       "file": "62.json",
       "title_nl": "Hoofdstuk LXIII",
       "title_en": "Section LXIII",
-      "n": 6,
-      "pairs": 6
+      "n": 19,
+      "pairs": 19
     },
     {
       "i": 62,
@@ -576,8 +576,8 @@
       "file": "63.json",
       "title_nl": "Hoofdstuk LXIV",
       "title_en": "Section LXIV",
-      "n": 6,
-      "pairs": 6
+      "n": 10,
+      "pairs": 10
     },
     {
       "i": 63,
@@ -585,8 +585,8 @@
       "file": "64.json",
       "title_nl": "Hoofdstuk LXV",
       "title_en": "Section LXV",
-      "n": 7,
-      "pairs": 7
+      "n": 18,
+      "pairs": 18
     },
     {
       "i": 64,
@@ -594,8 +594,8 @@
       "file": "65.json",
       "title_nl": "Hoofdstuk LXVI",
       "title_en": "Section LXVI",
-      "n": 8,
-      "pairs": 8
+      "n": 16,
+      "pairs": 16
     },
     {
       "i": 65,
@@ -603,8 +603,8 @@
       "file": "66.json",
       "title_nl": "Hoofdstuk LXVII",
       "title_en": "Section LXVII",
-      "n": 2,
-      "pairs": 2
+      "n": 7,
+      "pairs": 7
     },
     {
       "i": 66,
@@ -612,8 +612,8 @@
       "file": "67.json",
       "title_nl": "Hoofdstuk LXVIII",
       "title_en": "Section LXVIII",
-      "n": 6,
-      "pairs": 6
+      "n": 122,
+      "pairs": 122
     }
   ],
   "nl_words": 46570,

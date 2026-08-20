@@ -17,8 +17,8 @@
       "file": "01.json",
       "title_nl": "Hoofdstuk I",
       "title_en": "Chapter I",
-      "n": 25,
-      "pairs": 25
+      "n": 28,
+      "pairs": 28
     },
     {
       "i": 1,
@@ -26,8 +26,8 @@
       "file": "02.json",
       "title_nl": "Hoofdstuk II",
       "title_en": "Chapter II",
-      "n": 45,
-      "pairs": 45
+      "n": 33,
+      "pairs": 33
     },
     {
       "i": 2,
@@ -35,8 +35,8 @@
       "file": "03.json",
       "title_nl": "Hoofdstuk III",
       "title_en": "Chapter III",
-      "n": 47,
-      "pairs": 47
+      "n": 33,
+      "pairs": 33
     },
     {
       "i": 3,
@@ -53,8 +53,8 @@
       "file": "05.json",
       "title_nl": "Hoofdstuk V",
       "title_en": "Chapter V",
-      "n": 89,
-      "pairs": 89
+      "n": 68,
+      "pairs": 68
     },
     {
       "i": 5,
@@ -62,8 +62,8 @@
       "file": "06.json",
       "title_nl": "Hoofdstuk VI",
       "title_en": "Chapter VI",
-      "n": 95,
-      "pairs": 95
+      "n": 66,
+      "pairs": 66
     },
     {
       "i": 6,
@@ -71,8 +71,8 @@
       "file": "07.json",
       "title_nl": "Hoofdstuk VII",
       "title_en": "Chapter VII",
-      "n": 112,
-      "pairs": 112
+      "n": 76,
+      "pairs": 76
     },
     {
       "i": 7,
@@ -80,8 +80,8 @@
       "file": "08.json",
       "title_nl": "Hoofdstuk VIII",
       "title_en": "Chapter VIII",
-      "n": 162,
-      "pairs": 162
+      "n": 75,
+      "pairs": 75
     },
     {
       "i": 8,
@@ -89,8 +89,8 @@
       "file": "09.json",
       "title_nl": "Hoofdstuk IX",
       "title_en": "Chapter IX",
-      "n": 68,
-      "pairs": 68
+      "n": 46,
+      "pairs": 46
     },
     {
       "i": 9,
@@ -98,8 +98,8 @@
       "file": "10.json",
       "title_nl": "Hoofdstuk X",
       "title_en": "Chapter X",
-      "n": 26,
-      "pairs": 26
+      "n": 20,
+      "pairs": 20
     },
     {
       "i": 10,
@@ -107,8 +107,8 @@
       "file": "11.json",
       "title_nl": "Hoofdstuk XI",
       "title_en": "Chapter XI",
-      "n": 116,
-      "pairs": 116
+      "n": 73,
+      "pairs": 73
     },
     {
       "i": 11,
@@ -116,8 +116,8 @@
       "file": "12.json",
       "title_nl": "Hoofdstuk XII",
       "title_en": "Chapter XII",
-      "n": 65,
-      "pairs": 65
+      "n": 43,
+      "pairs": 43
     },
     {
       "i": 12,
@@ -125,8 +125,8 @@
       "file": "13.json",
       "title_nl": "Hoofdstuk XIII",
       "title_en": "Chapter XIII",
-      "n": 82,
-      "pairs": 82
+      "n": 57,
+      "pairs": 57
     },
     {
       "i": 13,
@@ -134,8 +134,8 @@
       "file": "14.json",
       "title_nl": "Hoofdstuk XIV",
       "title_en": "Chapter XIV",
-      "n": 189,
-      "pairs": 189
+      "n": 111,
+      "pairs": 111
     },
     {
       "i": 14,
@@ -143,8 +143,8 @@
       "file": "15.json",
       "title_nl": "Hoofdstuk XV",
       "title_en": "Chapter XV",
-      "n": 91,
-      "pairs": 91
+      "n": 60,
+      "pairs": 60
     },
     {
       "i": 15,
@@ -152,8 +152,8 @@
       "file": "16.json",
       "title_nl": "Hoofdstuk XVI",
       "title_en": "Chapter XVI",
-      "n": 97,
-      "pairs": 97
+      "n": 69,
+      "pairs": 69
     },
     {
       "i": 16,
@@ -161,8 +161,8 @@
       "file": "17.json",
       "title_nl": "Hoofdstuk XVII",
       "title_en": "Chapter XVII",
-      "n": 148,
-      "pairs": 148
+      "n": 101,
+      "pairs": 101
     },
     {
       "i": 17,
@@ -170,8 +170,8 @@
       "file": "18.json",
       "title_nl": "Hoofdstuk XVIII",
       "title_en": "Chapter XVIII",
-      "n": 74,
-      "pairs": 74
+      "n": 51,
+      "pairs": 51
     },
     {
       "i": 18,
@@ -179,8 +179,8 @@
       "file": "19.json",
       "title_nl": "Hoofdstuk XIX",
       "title_en": "Chapter XIX",
-      "n": 67,
-      "pairs": 67
+      "n": 41,
+      "pairs": 41
     },
     {
       "i": 19,
@@ -188,13 +188,13 @@
       "file": "20.json",
       "title_nl": "Hoofdstuk XX",
       "title_en": "Chapter XX",
-      "n": 238,
-      "pairs": 238
+      "n": 61,
+      "pairs": 61
     }
   ],
-  "nl_words": 123267,
-  "en_words": 99131,
-  "words_nl": 123267,
-  "words_en": 99131,
+  "nl_words": 98223,
+  "en_words": 96698,
+  "words_nl": 98223,
+  "words_en": 96698,
   "license": "Dutch: Max Havelaar — Project Gutenberg #11024 (public domain). English: Baron Alphonse Nahuÿs, 1868 — Project Gutenberg #70128 (public domain)."
 }

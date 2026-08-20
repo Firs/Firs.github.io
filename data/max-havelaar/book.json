@@ -11,140 +11,140 @@
       "title_nl": "Eerste Hoofdstuk",
       "title_en": "CHAPTER I.",
       "file": "data/max-havelaar/01.json",
-      "pairs": 8
+      "pairs": 28
     },
     {
       "id": "02",
       "title_nl": "Tweede Hoofdstuk",
       "title_en": "CHAPTER II.",
       "file": "data/max-havelaar/02.json",
-      "pairs": 24
+      "pairs": 33
     },
     {
       "id": "03",
       "title_nl": "Derde Hoofdstuk",
       "title_en": "CHAPTER III.",
       "file": "data/max-havelaar/03.json",
-      "pairs": 32
+      "pairs": 33
     },
     {
       "id": "04",
       "title_nl": "Vierde Hoofdstuk",
       "title_en": "CHAPTER IV.",
       "file": "data/max-havelaar/04.json",
-      "pairs": 38
+      "pairs": 82
     },
     {
       "id": "05",
       "title_nl": "Vijfde Hoofdstuk",
       "title_en": "CHAPTER V.",
       "file": "data/max-havelaar/05.json",
-      "pairs": 37
+      "pairs": 68
     },
     {
       "id": "06",
       "title_nl": "Zesde Hoofdstuk",
       "title_en": "CHAPTER VI.",
       "file": "data/max-havelaar/06.json",
-      "pairs": 61
+      "pairs": 66
     },
     {
       "id": "07",
       "title_nl": "Zevende Hoofdstuk",
       "title_en": "CHAPTER VII.",
       "file": "data/max-havelaar/07.json",
-      "pairs": 80
+      "pairs": 76
     },
     {
       "id": "08",
       "title_nl": "Achtste Hoofdstuk",
       "title_en": "CHAPTER VIII.",
       "file": "data/max-havelaar/08.json",
-      "pairs": 141
+      "pairs": 75
     },
     {
       "id": "09",
       "title_nl": "Negende Hoofdstuk",
       "title_en": "CHAPTER IX.",
       "file": "data/max-havelaar/09.json",
-      "pairs": 31
+      "pairs": 46
     },
     {
       "id": "10",
       "title_nl": "Tiende Hoofdstuk",
       "title_en": "CHAPTER X.",
       "file": "data/max-havelaar/10.json",
-      "pairs": 21
+      "pairs": 20
     },
     {
       "id": "11",
       "title_nl": "Elfde Hoofdstuk",
       "title_en": "CHAPTER XI.",
       "file": "data/max-havelaar/11.json",
-      "pairs": 129
+      "pairs": 73
     },
     {
       "id": "12",
       "title_nl": "Twaalfde Hoofdstuk",
       "title_en": "CHAPTER XII.",
       "file": "data/max-havelaar/12.json",
-      "pairs": 67
+      "pairs": 43
     },
     {
       "id": "13",
       "title_nl": "Dertiende Hoofdstuk",
       "title_en": "CHAPTER XIII.",
       "file": "data/max-havelaar/13.json",
-      "pairs": 28
+      "pairs": 57
     },
     {
       "id": "14",
       "title_nl": "Veertiende Hoofdstuk",
       "title_en": "CHAPTER XIV.",
       "file": "data/max-havelaar/14.json",
-      "pairs": 118
+      "pairs": 111
     },
     {
       "id": "15",
       "title_nl": "Vijftiende Hoofdstuk",
       "title_en": "CHAPTER XV.",
       "file": "data/max-havelaar/15.json",
-      "pairs": 51
+      "pairs": 60
     },
     {
       "id": "16",
       "title_nl": "Zestiende Hoofdstuk",
       "title_en": "CHAPTER XVI.",
       "file": "data/max-havelaar/16.json",
-      "pairs": 29
+      "pairs": 69
     },
     {
       "id": "17",
       "title_nl": "Zeventiende Hoofdstuk",
       "title_en": "CHAPTER XVII.",
       "file": "data/max-havelaar/17.json",
-      "pairs": 108
+      "pairs": 101
     },
     {
       "id": "18",
       "title_nl": "Achttiende Hoofdstuk",
       "title_en": "CHAPTER XVIII.",
       "file": "data/max-havelaar/18.json",
-      "pairs": 63
+      "pairs": 51
     },
     {
       "id": "19",
       "title_nl": "Negentiende Hoofdstuk",
       "title_en": "CHAPTER XIX.",
       "file": "data/max-havelaar/19.json",
-      "pairs": 69
+      "pairs": 41
     },
     {
       "id": "20",
       "title_nl": "Twintigste Hoofdstuk",
       "title_en": "CHAPTER XX.",
       "file": "data/max-havelaar/20.json",
-      "pairs": 153
+      "pairs": 61
     }
   ]
 }

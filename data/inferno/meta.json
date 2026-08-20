@@ -36,8 +36,8 @@
       "file": "03.json",
       "title_nl": "Zang III",
       "title_en": "Canto III",
-      "n": 46,
-      "pairs": 46
+      "n": 47,
+      "pairs": 47
     },
     {
       "i": 3,
@@ -45,8 +45,8 @@
       "file": "04.json",
       "title_nl": "Zang IV",
       "title_en": "Canto IV",
-      "n": 51,
-      "pairs": 51
+      "n": 52,
+      "pairs": 52
     },
     {
       "i": 4,
@@ -54,8 +54,8 @@
       "file": "05.json",
       "title_nl": "Zang V",
       "title_en": "Canto V",
-      "n": 48,
-      "pairs": 48
+      "n": 49,
+      "pairs": 49
     },
     {
       "i": 5,
@@ -63,8 +63,8 @@
       "file": "06.json",
       "title_nl": "Zang VI",
       "title_en": "Canto VI",
-      "n": 38,
-      "pairs": 38
+      "n": 40,
+      "pairs": 40
     },
     {
       "i": 6,
@@ -72,8 +72,8 @@
       "file": "07.json",
       "title_nl": "Zang VII",
       "title_en": "Canto VII",
-      "n": 44,
-      "pairs": 44
+      "n": 45,
+      "pairs": 45
     },
     {
       "i": 7,
@@ -81,8 +81,8 @@
       "file": "08.json",
       "title_nl": "Zang VIII",
       "title_en": "Canto VIII",
-      "n": 44,
-      "pairs": 44
+      "n": 45,
+      "pairs": 45
     },
     {
       "i": 8,
@@ -90,8 +90,8 @@
       "file": "09.json",
       "title_nl": "Zang IX",
       "title_en": "Canto IX",
-      "n": 44,
-      "pairs": 44
+      "n": 46,
+      "pairs": 46
     },
     {
       "i": 9,
@@ -126,8 +126,8 @@
       "file": "13.json",
       "title_nl": "Zang XIII",
       "title_en": "Canto XIII",
-      "n": 51,
-      "pairs": 51
+      "n": 52,
+      "pairs": 52
     },
     {
       "i": 13,
@@ -135,8 +135,8 @@
       "file": "14.json",
       "title_nl": "Zang XIV",
       "title_en": "Canto XIV",
-      "n": 47,
-      "pairs": 47
+      "n": 49,
+      "pairs": 49
     },
     {
       "i": 14,
@@ -144,8 +144,8 @@
       "file": "15.json",
       "title_nl": "Zang XV",
       "title_en": "Canto XV",
-      "n": 42,
-      "pairs": 42
+      "n": 43,
+      "pairs": 43
     },
     {
       "i": 15,
@@ -153,8 +153,8 @@
       "file": "16.json",
       "title_nl": "Zang XVI",
       "title_en": "Canto XVI",
-      "n": 46,
-      "pairs": 46
+      "n": 47,
+      "pairs": 47
     },
     {
       "i": 16,
@@ -162,8 +162,8 @@
       "file": "17.json",
       "title_nl": "Zang XVII",
       "title_en": "Canto XVII",
-      "n": 46,
-      "pairs": 46
+      "n": 47,
+      "pairs": 47
     },
     {
       "i": 17,
@@ -171,8 +171,8 @@
       "file": "18.json",
       "title_nl": "Zang XVIII",
       "title_en": "Canto XVIII",
-      "n": 45,
-      "pairs": 45
+      "n": 47,
+      "pairs": 47
     },
     {
       "i": 18,
@@ -180,8 +180,8 @@
       "file": "19.json",
       "title_nl": "Zang XIX",
       "title_en": "Canto XIX",
-      "n": 44,
-      "pairs": 44
+      "n": 46,
+      "pairs": 46
     },
     {
       "i": 19,
@@ -216,8 +216,8 @@
       "file": "23.json",
       "title_nl": "Zang XXIII",
       "title_en": "Canto XXIII",
-      "n": 49,
-      "pairs": 49
+      "n": 51,
+      "pairs": 51
     },
     {
       "i": 23,
@@ -243,8 +243,8 @@
       "file": "26.json",
       "title_nl": "Zang XXVI",
       "title_en": "Canto XXVI",
-      "n": 47,
-      "pairs": 47
+      "n": 49,
+      "pairs": 49
     },
     {
       "i": 26,
@@ -261,8 +261,8 @@
       "file": "28.json",
       "title_nl": "Zang XXVIII",
       "title_en": "Canto XXVIII",
-      "n": 47,
-      "pairs": 47
+      "n": 49,
+      "pairs": 49
     },
     {
       "i": 28,
@@ -306,8 +306,8 @@
       "file": "33.json",
       "title_nl": "Zang XXXIII",
       "title_en": "Canto XXXIII",
-      "n": 52,
-      "pairs": 52
+      "n": 54,
+      "pairs": 54
     },
     {
       "i": 33,
@@ -319,9 +319,9 @@
       "pairs": 48
     }
   ],
-  "nl_words": 41528,
-  "en_words": 37331,
-  "words_nl": 41528,
-  "words_en": 37331,
+  "nl_words": 39934,
+  "en_words": 37929,
+  "words_nl": 39934,
+  "words_en": 37929,
   "license": "Dutch: H. J. Boeken (prose) — Project Gutenberg #30229 (public domain). English: Henry Wadsworth Longfellow (verse) — Project Gutenberg #1001 (public domain)."
 }

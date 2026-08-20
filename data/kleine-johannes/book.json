@@ -11,98 +11,98 @@
       "title_nl": "I",
       "title_en": "I",
       "file": "data/kleine-johannes/01.json",
-      "pairs": 11
+      "pairs": 17
     },
     {
       "id": "02",
       "title_nl": "II",
       "title_en": "II",
       "file": "data/kleine-johannes/02.json",
-      "pairs": 111
+      "pairs": 61
     },
     {
       "id": "03",
       "title_nl": "III",
       "title_en": "III",
       "file": "data/kleine-johannes/03.json",
-      "pairs": 82
+      "pairs": 41
     },
     {
       "id": "04",
       "title_nl": "IV",
       "title_en": "IV",
       "file": "data/kleine-johannes/04.json",
-      "pairs": 94
+      "pairs": 56
     },
     {
       "id": "05",
       "title_nl": "V",
       "title_en": "V",
       "file": "data/kleine-johannes/05.json",
-      "pairs": 61
+      "pairs": 28
     },
     {
       "id": "06",
       "title_nl": "VI",
       "title_en": "VI",
       "file": "data/kleine-johannes/06.json",
-      "pairs": 33
+      "pairs": 19
     },
     {
       "id": "07",
       "title_nl": "VII",
       "title_en": "VII",
       "file": "data/kleine-johannes/07.json",
-      "pairs": 22
+      "pairs": 19
     },
     {
       "id": "08",
       "title_nl": "VIII",
       "title_en": "VIII",
       "file": "data/kleine-johannes/08.json",
-      "pairs": 81
+      "pairs": 38
     },
     {
       "id": "09",
       "title_nl": "IX",
       "title_en": "IX",
       "file": "data/kleine-johannes/09.json",
-      "pairs": 119
+      "pairs": 45
     },
     {
       "id": "10",
       "title_nl": "X",
       "title_en": "X",
       "file": "data/kleine-johannes/10.json",
-      "pairs": 85
+      "pairs": 34
     },
     {
       "id": "11",
       "title_nl": "XI",
       "title_en": "XI",
       "file": "data/kleine-johannes/11.json",
-      "pairs": 97
+      "pairs": 52
     },
     {
       "id": "12",
       "title_nl": "XII",
       "title_en": "XII",
       "file": "data/kleine-johannes/12.json",
-      "pairs": 56
+      "pairs": 31
     },
     {
       "id": "13",
       "title_nl": "XIII",
       "title_en": "XIII",
       "file": "data/kleine-johannes/13.json",
-      "pairs": 116
+      "pairs": 53
     },
     {
       "id": "14",
       "title_nl": "XIV",
       "title_en": "XIV",
       "file": "data/kleine-johannes/14.json",
-      "pairs": 37
+      "pairs": 21
     }
   ]
 }

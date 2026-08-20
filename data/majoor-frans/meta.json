@@ -17,8 +17,8 @@
       "file": "01.json",
       "title_nl": "Brief 1",
       "title_en": "A Letter from Sir Leopold van Zonshoven to Mr. William Verheyst at A----.",
-      "n": 12,
-      "pairs": 12
+      "n": 131,
+      "pairs": 131
     },
     {
       "i": 1,
@@ -26,8 +26,8 @@
       "file": "02.json",
       "title_nl": "Brief 2",
       "title_en": "Mr. William Verheyst receives an Anonymous Letter.",
-      "n": 16,
-      "pairs": 16
+      "n": 11,
+      "pairs": 11
     },
     {
       "i": 2,
@@ -35,8 +35,8 @@
       "file": "03.json",
       "title_nl": "Brief 3",
       "title_en": "The Honourable Miss Sophia Roselaer de Werve's Letter to her Grand-nephew.",
-      "n": 16,
-      "pairs": 16
+      "n": 10,
+      "pairs": 10
     },
     {
       "i": 3,
@@ -44,8 +44,8 @@
       "file": "04.json",
       "title_nl": "Brief 4",
       "title_en": "\"Now, what do you say to this?\" asked Leopold, as Verheyst folded up the letter ",
-      "n": 31,
-      "pairs": 31
+      "n": 25,
+      "pairs": 25
     },
     {
       "i": 4,
@@ -53,8 +53,8 @@
       "file": "05.json",
       "title_nl": "Brief 5",
       "title_en": "Leopold van Zonshoven to Mr. William Verheyst.",
-      "n": 22,
-      "pairs": 22
+      "n": 15,
+      "pairs": 15
     },
     {
       "i": 5,
@@ -62,8 +62,8 @@
       "file": "06.json",
       "title_nl": "Brief VI",
       "title_en": "Chapter VI",
-      "n": 25,
-      "pairs": 25
+      "n": 18,
+      "pairs": 18
     },
     {
       "i": 6,
@@ -71,8 +71,8 @@
       "file": "07.json",
       "title_nl": "Brief VII",
       "title_en": "Chapter VII",
-      "n": 15,
-      "pairs": 15
+      "n": 10,
+      "pairs": 10
     },
     {
       "i": 7,
@@ -80,8 +80,8 @@
       "file": "08.json",
       "title_nl": "Brief VIII",
       "title_en": "Chapter VIII",
-      "n": 51,
-      "pairs": 51
+      "n": 38,
+      "pairs": 38
     },
     {
       "i": 8,
@@ -89,8 +89,8 @@
       "file": "09.json",
       "title_nl": "Brief IX",
       "title_en": "Chapter IX",
-      "n": 20,
-      "pairs": 20
+      "n": 13,
+      "pairs": 13
     },
     {
       "i": 9,
@@ -98,8 +98,8 @@
       "file": "10.json",
       "title_nl": "Brief X",
       "title_en": "Chapter X",
-      "n": 29,
-      "pairs": 29
+      "n": 21,
+      "pairs": 21
     },
     {
       "i": 10,
@@ -107,8 +107,8 @@
       "file": "11.json",
       "title_nl": "Brief XI",
       "title_en": "Chapter XI",
-      "n": 23,
-      "pairs": 23
+      "n": 16,
+      "pairs": 16
     },
     {
       "i": 11,
@@ -116,8 +116,8 @@
       "file": "12.json",
       "title_nl": "Brief XII",
       "title_en": "Chapter XII",
-      "n": 41,
-      "pairs": 41
+      "n": 34,
+      "pairs": 34
     },
     {
       "i": 12,
@@ -125,8 +125,8 @@
       "file": "13.json",
       "title_nl": "Brief XIII",
       "title_en": "Chapter XIII",
-      "n": 13,
-      "pairs": 13
+      "n": 9,
+      "pairs": 9
     },
     {
       "i": 13,
@@ -134,8 +134,8 @@
       "file": "14.json",
       "title_nl": "Brief XIV",
       "title_en": "Chapter XIV",
-      "n": 23,
-      "pairs": 23
+      "n": 17,
+      "pairs": 17
     },
     {
       "i": 14,
@@ -143,8 +143,8 @@
       "file": "15.json",
       "title_nl": "Brief XV",
       "title_en": "Chapter XV",
-      "n": 22,
-      "pairs": 22
+      "n": 15,
+      "pairs": 15
     },
     {
       "i": 15,
@@ -152,8 +152,8 @@
       "file": "16.json",
       "title_nl": "Brief XVI",
       "title_en": "Chapter XVI",
-      "n": 26,
-      "pairs": 26
+      "n": 18,
+      "pairs": 18
     },
     {
       "i": 16,
@@ -161,8 +161,8 @@
       "file": "17.json",
       "title_nl": "Brief XVII",
       "title_en": "Chapter XVII",
-      "n": 14,
-      "pairs": 14
+      "n": 9,
+      "pairs": 9
     },
     {
       "i": 17,
@@ -170,8 +170,8 @@
       "file": "18.json",
       "title_nl": "Brief XVIII",
       "title_en": "Chapter XVIII",
-      "n": 27,
-      "pairs": 27
+      "n": 19,
+      "pairs": 19
     },
     {
       "i": 18,
@@ -179,8 +179,8 @@
       "file": "19.json",
       "title_nl": "Brief XIX",
       "title_en": "Chapter XIX",
-      "n": 18,
-      "pairs": 18
+      "n": 12,
+      "pairs": 12
     },
     {
       "i": 19,
@@ -188,8 +188,8 @@
       "file": "20.json",
       "title_nl": "Brief XX",
       "title_en": "Chapter XX",
-      "n": 27,
-      "pairs": 27
+      "n": 19,
+      "pairs": 19
     },
     {
       "i": 20,
@@ -197,8 +197,8 @@
       "file": "21.json",
       "title_nl": "Brief XXI",
       "title_en": "Chapter XXI",
-      "n": 23,
-      "pairs": 23
+      "n": 16,
+      "pairs": 16
     },
     {
       "i": 21,
@@ -206,8 +206,8 @@
       "file": "22.json",
       "title_nl": "Brief XXII",
       "title_en": "Chapter XXII",
-      "n": 33,
-      "pairs": 33
+      "n": 27,
+      "pairs": 27
     },
     {
       "i": 22,
@@ -215,8 +215,8 @@
       "file": "23.json",
       "title_nl": "Brief XXIII",
       "title_en": "Chapter XXIII",
-      "n": 26,
-      "pairs": 26
+      "n": 19,
+      "pairs": 19
     },
     {
       "i": 23,
@@ -224,8 +224,8 @@
       "file": "24.json",
       "title_nl": "Brief XXIV",
       "title_en": "Chapter XXIV",
-      "n": 39,
-      "pairs": 39
+      "n": 33,
+      "pairs": 33
     },
     {
       "i": 24,
@@ -233,8 +233,8 @@
       "file": "25.json",
       "title_nl": "Brief XXV",
       "title_en": "Chapter XXV",
-      "n": 30,
-      "pairs": 30
+      "n": 22,
+      "pairs": 22
     },
     {
       "i": 25,
@@ -242,8 +242,8 @@
       "file": "26.json",
       "title_nl": "Brief XXVI",
       "title_en": "Chapter XXVI",
-      "n": 30,
-      "pairs": 30
+      "n": 23,
+      "pairs": 23
     },
     {
       "i": 26,
@@ -251,8 +251,8 @@
       "file": "27.json",
       "title_nl": "Brief XXVII",
       "title_en": "Chapter XXVII",
-      "n": 37,
-      "pairs": 37
+      "n": 29,
+      "pairs": 29
     },
     {
       "i": 27,
@@ -260,8 +260,8 @@
       "file": "28.json",
       "title_nl": "Brief XXVIII",
       "title_en": "Chapter XXVIII",
-      "n": 30,
-      "pairs": 30
+      "n": 23,
+      "pairs": 23
     },
     {
       "i": 28,
@@ -269,8 +269,8 @@
       "file": "29.json",
       "title_nl": "Brief XXIX",
       "title_en": "Chapter XXIX",
-      "n": 44,
-      "pairs": 44
+      "n": 37,
+      "pairs": 37
     },
     {
       "i": 29,
@@ -278,8 +278,8 @@
       "file": "30.json",
       "title_nl": "Brief XXX",
       "title_en": "Chapter XXX",
-      "n": 29,
-      "pairs": 29
+      "n": 22,
+      "pairs": 22
     },
     {
       "i": 30,
@@ -287,8 +287,8 @@
       "file": "31.json",
       "title_nl": "Brief XXXI",
       "title_en": "Chapter XXXI",
-      "n": 35,
-      "pairs": 35
+      "n": 28,
+      "pairs": 28
     },
     {
       "i": 31,
@@ -296,8 +296,8 @@
       "file": "32.json",
       "title_nl": "Brief XXXII",
       "title_en": "Chapter XXXII",
-      "n": 29,
-      "pairs": 29
+      "n": 20,
+      "pairs": 20
     },
     {
       "i": 32,
@@ -305,8 +305,8 @@
       "file": "33.json",
       "title_nl": "Brief XXXIII",
       "title_en": "Chapter XXXIII",
-      "n": 30,
-      "pairs": 30
+      "n": 22,
+      "pairs": 22
     },
     {
       "i": 33,
@@ -314,8 +314,8 @@
       "file": "34.json",
       "title_nl": "Brief 34",
       "title_en": "When I arrived at the hotel in Zutphen, I was surprised to find a letter awaitin",
-      "n": 25,
-      "pairs": 25
+      "n": 18,
+      "pairs": 18
     },
     {
       "i": 34,
@@ -323,8 +323,8 @@
       "file": "35.json",
       "title_nl": "Brief XXXV",
       "title_en": "Chapter XXXV",
-      "n": 26,
-      "pairs": 26
+      "n": 18,
+      "pairs": 18
     }
   ],
   "nl_words": 136538,

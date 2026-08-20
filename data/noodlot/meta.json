@@ -17,8 +17,8 @@
       "file": "01.json",
       "title_nl": "Hoofdstuk I",
       "title_en": "Chapter I",
-      "n": 79,
-      "pairs": 79
+      "n": 53,
+      "pairs": 53
     },
     {
       "i": 1,
@@ -26,8 +26,8 @@
       "file": "02.json",
       "title_nl": "Hoofdstuk II",
       "title_en": "Chapter II",
-      "n": 92,
-      "pairs": 92
+      "n": 58,
+      "pairs": 58
     },
     {
       "i": 2,
@@ -35,8 +35,8 @@
       "file": "03.json",
       "title_nl": "Hoofdstuk III",
       "title_en": "Chapter III",
-      "n": 401,
-      "pairs": 401
+      "n": 276,
+      "pairs": 276
     },
     {
       "i": 3,
@@ -44,8 +44,8 @@
       "file": "04.json",
       "title_nl": "Hoofdstuk IV",
       "title_en": "Chapter IV",
-      "n": 170,
-      "pairs": 170
+      "n": 109,
+      "pairs": 109
     },
     {
       "i": 4,
@@ -53,8 +53,8 @@
       "file": "05.json",
       "title_nl": "Hoofdstuk V",
       "title_en": "Chapter V",
-      "n": 150,
-      "pairs": 150
+      "n": 68,
+      "pairs": 68
     }
   ],
   "nl_words": 45188,

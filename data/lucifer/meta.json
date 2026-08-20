@@ -17,8 +17,8 @@
       "file": "01.json",
       "title_nl": "Eerste bedrijf",
       "title_en": "Act I",
-      "n": 61,
-      "pairs": 61
+      "n": 39,
+      "pairs": 39
     },
     {
       "i": 1,
@@ -26,8 +26,8 @@
       "file": "02.json",
       "title_nl": "Tweede bedrijf",
       "title_en": "Act II",
-      "n": 75,
-      "pairs": 75
+      "n": 67,
+      "pairs": 67
     },
     {
       "i": 2,
@@ -35,8 +35,8 @@
       "file": "03.json",
       "title_nl": "Derde bedrijf",
       "title_en": "Act III",
-      "n": 109,
-      "pairs": 109
+      "n": 136,
+      "pairs": 136
     },
     {
       "i": 3,
@@ -44,8 +44,8 @@
       "file": "04.json",
       "title_nl": "Vierde bedrijf",
       "title_en": "Act IV",
-      "n": 65,
-      "pairs": 65
+      "n": 55,
+      "pairs": 55
     },
     {
       "i": 4,
@@ -53,8 +53,8 @@
       "file": "05.json",
       "title_nl": "Vijfde bedrijf",
       "title_en": "Act V",
-      "n": 87,
-      "pairs": 87
+      "n": 33,
+      "pairs": 33
     }
   ],
   "nl_words": 23229,

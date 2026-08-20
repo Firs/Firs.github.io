@@ -11,238 +11,238 @@
       "title_nl": "Eerste Zang.",
       "title_en": "Inferno: Canto I",
       "file": "data/inferno/01.json",
-      "pairs": 46
+      "pairs": 47
     },
     {
       "id": "02",
       "title_nl": "Tweede Zang.",
       "title_en": "Inferno: Canto II",
       "file": "data/inferno/02.json",
-      "pairs": 48
+      "pairs": 49
     },
     {
       "id": "03",
       "title_nl": "Derde Zang.",
       "title_en": "Inferno: Canto III",
       "file": "data/inferno/03.json",
-      "pairs": 46
+      "pairs": 47
     },
     {
       "id": "04",
       "title_nl": "Vierde Zang.",
       "title_en": "Inferno: Canto IV",
       "file": "data/inferno/04.json",
-      "pairs": 51
+      "pairs": 52
     },
     {
       "id": "05",
       "title_nl": "Vijfde Zang.",
       "title_en": "Inferno: Canto V",
       "file": "data/inferno/05.json",
-      "pairs": 48
+      "pairs": 49
     },
     {
       "id": "06",
       "title_nl": "Zesde Zang.",
       "title_en": "Inferno: Canto VI",
       "file": "data/inferno/06.json",
-      "pairs": 39
+      "pairs": 40
     },
     {
       "id": "07",
       "title_nl": "Zevende Zang.",
       "title_en": "Inferno: Canto VII",
       "file": "data/inferno/07.json",
-      "pairs": 44
+      "pairs": 45
     },
     {
       "id": "08",
       "title_nl": "Achtste Zang.",
       "title_en": "Inferno: Canto VIII",
       "file": "data/inferno/08.json",
-      "pairs": 44
+      "pairs": 45
     },
     {
       "id": "09",
       "title_nl": "Negende Zang.",
       "title_en": "Inferno: Canto IX",
       "file": "data/inferno/09.json",
-      "pairs": 45
+      "pairs": 46
     },
     {
       "id": "10",
       "title_nl": "Tiende Zang.",
       "title_en": "Inferno: Canto X",
       "file": "data/inferno/10.json",
-      "pairs": 46
+      "pairs": 47
     },
     {
       "id": "11",
       "title_nl": "Elfde Zang.",
       "title_en": "Inferno: Canto XI",
       "file": "data/inferno/11.json",
-      "pairs": 38
+      "pairs": 39
     },
     {
       "id": "12",
       "title_nl": "Twaalfde Zang.",
       "title_en": "Inferno: Canto XII",
       "file": "data/inferno/12.json",
-      "pairs": 47
+      "pairs": 48
     },
     {
       "id": "13",
       "title_nl": "Dertiende Zang.",
       "title_en": "Inferno: Canto XIII",
       "file": "data/inferno/13.json",
-      "pairs": 51
+      "pairs": 52
     },
     {
       "id": "14",
       "title_nl": "Veertiende Zang.",
       "title_en": "Inferno: Canto XIV",
       "file": "data/inferno/14.json",
-      "pairs": 48
+      "pairs": 49
     },
     {
       "id": "15",
       "title_nl": "Vijftiende Zang.",
       "title_en": "Inferno: Canto XV",
       "file": "data/inferno/15.json",
-      "pairs": 42
+      "pairs": 43
     },
     {
       "id": "16",
       "title_nl": "Zestiende Zang.",
       "title_en": "Inferno: Canto XVI",
       "file": "data/inferno/16.json",
-      "pairs": 46
+      "pairs": 47
     },
     {
       "id": "17",
       "title_nl": "Zeventiende Zang.",
       "title_en": "Inferno: Canto XVII",
       "file": "data/inferno/17.json",
-      "pairs": 46
+      "pairs": 47
     },
     {
       "id": "18",
       "title_nl": "Achttiende Zang.",
       "title_en": "Inferno: Canto XVIII",
       "file": "data/inferno/18.json",
-      "pairs": 46
+      "pairs": 47
     },
     {
       "id": "19",
       "title_nl": "Negentiende Zang.",
       "title_en": "Inferno: Canto XIX",
       "file": "data/inferno/19.json",
-      "pairs": 45
+      "pairs": 46
     },
     {
       "id": "20",
       "title_nl": "Twintigste Zang.",
       "title_en": "Inferno: Canto XX",
       "file": "data/inferno/20.json",
-      "pairs": 44
+      "pairs": 45
     },
     {
       "id": "21",
       "title_nl": "Een-En-Twintigste Zang.",
       "title_en": "Inferno: Canto XXI",
       "file": "data/inferno/21.json",
-      "pairs": 47
+      "pairs": 48
     },
     {
       "id": "22",
       "title_nl": "Twee-En-Twintigste Zang.",
       "title_en": "Inferno: Canto XXII",
       "file": "data/inferno/22.json",
-      "pairs": 51
+      "pairs": 52
     },
     {
       "id": "23",
       "title_nl": "Drie-En-Twintigste Zang.",
       "title_en": "Inferno: Canto XXIII",
       "file": "data/inferno/23.json",
-      "pairs": 50
+      "pairs": 51
     },
     {
       "id": "24",
       "title_nl": "Vier-En-Twintigste Zang.",
       "title_en": "Inferno: Canto XXIV",
       "file": "data/inferno/24.json",
-      "pairs": 51
+      "pairs": 52
     },
     {
       "id": "25",
       "title_nl": "Vijf-En-Twintigste Zang.",
       "title_en": "Inferno: Canto XXV",
       "file": "data/inferno/25.json",
-      "pairs": 51
+      "pairs": 52
     },
     {
       "id": "26",
       "title_nl": "Zes-En-Twintigste Zang.",
       "title_en": "Inferno: Canto XXVI",
       "file": "data/inferno/26.json",
-      "pairs": 48
+      "pairs": 49
     },
     {
       "id": "27",
       "title_nl": "Zeven-En-Twintigste Zang.",
       "title_en": "Inferno: Canto XXVII",
       "file": "data/inferno/27.json",
-      "pairs": 46
+      "pairs": 47
     },
     {
       "id": "28",
       "title_nl": "Acht-En-Twintigste Zang.",
       "title_en": "Inferno: Canto XXVIII",
       "file": "data/inferno/28.json",
-      "pairs": 48
+      "pairs": 49
     },
     {
       "id": "29",
       "title_nl": "Negen-En-Twintigste Zang.",
       "title_en": "Inferno: Canto XXIX",
       "file": "data/inferno/29.json",
-      "pairs": 47
+      "pairs": 48
     },
     {
       "id": "30",
       "title_nl": "Dertigste Zang.",
       "title_en": "Inferno: Canto XXX",
       "file": "data/inferno/30.json",
-      "pairs": 50
+      "pairs": 51
     },
     {
       "id": "31",
       "title_nl": "Een-En-Dertigste Zang.",
       "title_en": "Inferno: Canto XXXI",
       "file": "data/inferno/31.json",
-      "pairs": 49
+      "pairs": 50
     },
     {
       "id": "32",
       "title_nl": "Twee-En-Dertigste Zang.",
       "title_en": "Inferno: Canto XXXII",
       "file": "data/inferno/32.json",
-      "pairs": 47
+      "pairs": 48
     },
     {
       "id": "33",
       "title_nl": "Drie-En-Dertigste Zang.",
       "title_en": "Inferno: Canto XXXIII",
       "file": "data/inferno/33.json",
-      "pairs": 53
+      "pairs": 54
     },
     {
       "id": "34",
       "title_nl": "Vier-En-Dertigste Zang.",
       "title_en": "Inferno: Canto XXXIV",
       "file": "data/inferno/34.json",
-      "pairs": 47
+      "pairs": 48
     }
   ]
 }

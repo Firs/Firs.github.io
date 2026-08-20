@@ -18,8 +18,8 @@
       "file": "01.json",
       "title_nl": "Eerste deel — Over God",
       "title_en": "Part I — Concerning God",
-      "n": 254,
-      "pairs": 254
+      "n": 227,
+      "pairs": 227
     },
     {
       "i": 1,
@@ -27,8 +27,8 @@
       "file": "02.json",
       "title_nl": "Tweede deel — Over de aard en de oorsprong van den geest",
       "title_en": "Part II — Of the Nature and Origin of the Mind",
-      "n": 325,
-      "pairs": 325
+      "n": 304,
+      "pairs": 304
     },
     {
       "i": 2,
@@ -36,8 +36,8 @@
       "file": "03.json",
       "title_nl": "Derde deel — Over de oorsprong en de aard der aandoeningen",
       "title_en": "Part III — On the Origin and Nature of the Emotions",
-      "n": 414,
-      "pairs": 414
+      "n": 388,
+      "pairs": 388
     },
     {
       "i": 3,
@@ -45,8 +45,8 @@
       "file": "04.json",
       "title_nl": "Vierde deel — Over de menschelijke knechtschap",
       "title_en": "Part IV — Of Human Bondage",
-      "n": 401,
-      "pairs": 401
+      "n": 379,
+      "pairs": 379
     },
     {
       "i": 4,
@@ -54,8 +54,8 @@
       "file": "05.json",
       "title_nl": "Vijfde deel — Over de macht van het verstand",
       "title_en": "Part V — Of the Power of the Understanding",
-      "n": 198,
-      "pairs": 198
+      "n": 179,
+      "pairs": 179
     }
   ],
   "nl_words": 90757,

@@ -127,6 +127,25 @@ function applySwap(on) {
   if (panelState) fillPanel();
 }
 
+function syncHeaderH() {
+  const bar = document.querySelector(".top");
+  if (!bar) return;
+  const h = Math.ceil(bar.getBoundingClientRect().height);
+  if (h > 0) document.documentElement.style.setProperty("--header-h", h + "px");
+}
+
+let headerRO = null;
+function bindHeaderSync() {
+  const bar = document.querySelector(".top");
+  if (!bar) return;
+  syncHeaderH();
+  if (!headerRO && window.ResizeObserver) {
+    headerRO = new ResizeObserver(syncHeaderH);
+    headerRO.observe(bar);
+  }
+  window.addEventListener("resize", syncHeaderH);
+}
+
 function fmtWords(n) {
   if (!n) return "";
   return n >= 1000 ? Math.round(n / 1000) + "k woorden" : n + " woorden";
@@ -135,6 +154,10 @@ function fmtWords(n) {
 function esc(s) {
   return String(s || "")
     .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+
+function pretty(s) {
+  return esc(s).replace(/_([^_\n]{1,120})_/g, "<em>$1</em>");
 }
 
 function chapIndex(meta, chap) {
@@ -152,11 +175,21 @@ function chapIndex(meta, chap) {
 
 /* ---------- span wrapping ---------- */
 
+function unitsOf(p) {
+  if (!p) return [];
+  if (p.words && p.words.length) return p.words;
+  const spans = p.spans || [];
+  const w = spans.filter((s) => /w\d+$/.test(s.id || ""));
+  return w.length ? w : spans;
+}
+
 function tapUnits(p) {
-  const spans = (p && p.spans) || [];
-  if (!spans.length) return [];
-  const words = spans.filter((s) => /w\d+$/.test(s.id || ""));
-  return words.length ? words : spans;
+  return unitsOf(p);
+}
+
+function findUnit(p, sid) {
+  return unitsOf(p).find((s) => s.id === sid)
+    || ((p && p.spans) || []).find((s) => s.id === sid);
 }
 
 function nonOverlap(ranges) {
@@ -175,18 +208,18 @@ function nonOverlap(ranges) {
 
 function wrapRanges(text, ranges, activeSid, markEn) {
   if (!text) return '<span class="empty">—</span>';
-  if (!ranges.length) return esc(text);
+  if (!ranges.length) return pretty(text);
   let html = "";
   let pos = 0;
   for (const r of ranges) {
-    if (r.a > pos) html += esc(text.slice(pos, r.a));
-    const inner = esc(text.slice(r.a, r.b));
+    if (r.a > pos) html += pretty(text.slice(pos, r.a));
+    const inner = pretty(text.slice(r.a, r.b));
     const on = activeSid && r.s.id === activeSid;
     const body = (on && markEn) ? `<mark class="en-hit">${inner}</mark>` : inner;
     html += `<span class="span${on ? " on" : ""}" data-sid="${esc(r.s.id)}">${body}</span>`;
     pos = r.b;
   }
-  if (pos < text.length) html += esc(text.slice(pos));
+  if (pos < text.length) html += pretty(text.slice(pos));
   return html;
 }
 
@@ -241,9 +274,9 @@ function nlHTML(p, activeSid) {
     if (ranges.length) return wrapRanges(nl, ranges, activeSid, false);
   }
   if (p.nl_spans && p.nl_spans.length) {
-    return p.nl_spans.map((s) => `<span class="span">${esc(s.t || s.text || "")}</span>`).join(" ");
+    return p.nl_spans.map((s) => `<span class="span">${pretty(s.t || s.text || "")}</span>`).join(" ");
   }
-  return nl ? esc(nl) : '<span class="empty">—</span>';
+  return nl ? pretty(nl) : '<span class="empty">—</span>';
 }
 
 function enHTML(p, activeSid) {
@@ -253,7 +286,7 @@ function enHTML(p, activeSid) {
     const ranges = enRanges(en, units);
     if (ranges.length) return wrapRanges(en, ranges, activeSid, true);
   }
-  return en ? esc(en) : '<span class="empty">—</span>';
+  return en ? pretty(en) : '<span class="empty">—</span>';
 }
 
 function pairHTML(p) {
@@ -334,6 +367,7 @@ function fillPanel() {
     panel.setAttribute("aria-hidden", "true");
     scrim.hidden = true;
     document.body.classList.remove("np-open");
+    document.documentElement.style.removeProperty("--np-h");
     return;
   }
   const note = chapNotes[panelState.sid] || null;
@@ -356,8 +390,8 @@ function fillPanel() {
 
   let html = "";
   html += `<div class="np-quote">`;
-  html += `<div class="np-nl">${esc(panelState.nl) || "—"}</div>`;
-  html += `<div class="np-en">${esc(panelState.en) || "—"}</div>`;
+  html += `<div class="np-nl">${pretty(panelState.nl) || "—"}</div>`;
+  html += `<div class="np-en">${pretty(panelState.en) || "—"}</div>`;
   html += `</div>`;
 
   if (cefr || reg) {
@@ -445,8 +479,15 @@ function fillPanel() {
   body.innerHTML = html;
   panel.hidden = false;
   panel.setAttribute("aria-hidden", "false");
-  scrim.hidden = false;
+  if (scrim) scrim.hidden = true;
   document.body.classList.add("np-open");
+  const h = panel.getBoundingClientRect().height;
+  if (h > 0) document.documentElement.style.setProperty("--np-h", h + "px");
+  const pair = app.querySelector(`.pair[data-id="${panelState.pairId}"]`);
+  if (pair) {
+    const focus = pair.querySelector(".span.on") || pair.querySelector(".nl") || pair;
+    try { focus.scrollIntoView({ block: "nearest", inline: "nearest" }); } catch { /* ignore */ }
+  }
 }
 
 function clearSpanHi() {
@@ -464,7 +505,7 @@ function highlightPair(pair) {
   if (pair) {
     pair.classList.add("on");
     const focus = pair.querySelector(".span.on") || pair.querySelector(".nl") || pair;
-    try { focus.scrollIntoView({ block: "nearest" }); } catch { /* ignore */ }
+    try { focus.scrollIntoView({ block: "nearest", inline: "nearest" }); } catch { /* ignore */ }
   }
 }
 
@@ -485,7 +526,7 @@ function paintActiveSpan(sid, pair) {
 function activateSpan(sid, pair) {
   if (!sid || !pair) return;
   const p = chapParas.get(pair.dataset.id);
-  const span = ((p && p.spans) || []).find((s) => s.id === sid);
+  const span = findUnit(p, sid);
   const nl = span ? (span.t || "") : "";
   const en = span && p ? String(p.en || "").slice(span.i, span.j) : "";
   const pos = span && (span.pos || span.p) || "";
@@ -506,6 +547,7 @@ function closePanel() {
   }
   if (scrim) scrim.hidden = true;
   document.body.classList.remove("np-open");
+  document.documentElement.style.removeProperty("--np-h");
 }
 
 function bindCols() {
@@ -563,6 +605,7 @@ async function renderLibrary() {
     <div class="grid">${cards}</div>
     ${dropped ? `<section class="dropped"><h3>Niet opgenomen</h3><ul>${dropped}</ul></section>` : ""}
   `;
+  syncHeaderH();
 }
 
 async function renderBook(id) {
@@ -585,6 +628,7 @@ async function renderBook(id) {
     <ol class="chlist">${items}</ol>
     <p class="license">${esc(meta.license || meta.attribution || "")}</p>
   `;
+  syncHeaderH();
 }
 
 async function renderChap(id, chapKey) {
@@ -640,6 +684,7 @@ async function renderChap(id, chapKey) {
   };
   bindCols();
   window.scrollTo(0, 0);
+  syncHeaderH();
 }
 
 async function route() {
@@ -654,6 +699,7 @@ async function route() {
 }
 
 ensurePanel();
+bindHeaderSync();
 document.addEventListener("keydown", (ev) => {
   if (ev.key === "Escape") closePanel();
 });

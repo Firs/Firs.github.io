@@ -33,10 +33,10 @@
       "kind": "pairs",
       "chapters": 20,
       "n_chapters": 20,
-      "nl_words": 123267,
-      "en_words": 99131,
-      "words_nl": 123267,
-      "words_en": 99131,
+      "nl_words": 98223,
+      "en_words": 96698,
+      "words_nl": 98223,
+      "words_en": 96698,
       "p18_nl_words": null
     },
     {
@@ -193,9 +193,9 @@
       "kind": "pairs",
       "chapters": 20,
       "n_chapters": 20,
-      "nl_words": 101564,
+      "nl_words": 101541,
       "en_words": 120757,
-      "words_nl": 101564,
+      "words_nl": 101541,
       "words_en": 120757,
       "p18_nl_words": null
     },
@@ -232,10 +232,10 @@
       "kind": "pairs",
       "chapters": 10,
       "n_chapters": 10,
-      "nl_words": 106007,
-      "en_words": 118264,
-      "words_nl": 106007,
-      "words_en": 118264,
+      "nl_words": 105889,
+      "en_words": 118127,
+      "words_nl": 105889,
+      "words_en": 118127,
       "p18_nl_words": null
     },
     {
@@ -252,10 +252,10 @@
       "kind": "pairs",
       "chapters": 34,
       "n_chapters": 34,
-      "nl_words": 41528,
-      "en_words": 37331,
-      "words_nl": 41528,
-      "words_en": 37331,
+      "nl_words": 39934,
+      "en_words": 37929,
+      "words_nl": 39934,
+      "words_en": 37929,
       "p18_nl_words": null
     }
   ],

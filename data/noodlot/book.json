@@ -11,35 +11,35 @@
       "title_nl": "HOOFDSTUK I.",
       "title_en": "Part I",
       "file": "data/noodlot/01.json",
-      "pairs": 56
+      "pairs": 53
     },
     {
       "id": "02",
       "title_nl": "HOOFDSTUK II.",
       "title_en": "Part Ii.",
       "file": "data/noodlot/02.json",
-      "pairs": 106
+      "pairs": 58
     },
     {
       "id": "03",
       "title_nl": "HOOFDSTUK III.",
       "title_en": "Part Iii.",
       "file": "data/noodlot/03.json",
-      "pairs": 422
+      "pairs": 276
     },
     {
       "id": "04",
       "title_nl": "HOOFDSTUK IV.",
       "title_en": "Part Iv.",
       "file": "data/noodlot/04.json",
-      "pairs": 199
+      "pairs": 109
     },
     {
       "id": "05",
       "title_nl": "HOOFDSTUK V.",
       "title_en": "Part V.",
       "file": "data/noodlot/05.json",
-      "pairs": 126
+      "pairs": 68
     }
   ]
 }

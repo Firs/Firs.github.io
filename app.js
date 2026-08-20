@@ -57,6 +57,26 @@ function parseHash() {
   return { book: parts[0] || null, chap: parts[1] || null };
 }
 
+function isSwap() {
+  try { return localStorage.getItem("nedeSwap") === "1"; }
+  catch { return false; }
+}
+
+function saveSwap(on) {
+  try { localStorage.setItem("nedeSwap", on ? "1" : "0"); }
+  catch { /* private / blocked storage */ }
+}
+
+function applySwap(on) {
+  const cols = app.querySelector(".cols");
+  if (cols) cols.classList.toggle("swap", !!on);
+  const btn = $("#swapBtn");
+  if (btn) {
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+    btn.title = on ? "Nederlands links, Engels rechts" : "Engels links, Nederlands rechts";
+  }
+}
+
 function fmtWords(n) {
   if (!n) return "";
   return n >= 1000 ? Math.round(n / 1000) + "k woorden" : n + " woorden";
@@ -154,10 +174,12 @@ async function renderChap(id, chapKey) {
     `<option value="${c.id || j}" ${j === i ? "selected" : ""}>${j + 1}. ${esc(c.title_nl)}</option>`
   ).join("");
   topMid.innerHTML = `<select class="chap" id="chapSel">${opts}</select>`;
+  const swapped = isSwap();
   topEnd.innerHTML = `
     <a class="navbtn" href="#/${esc(id)}">Inhoud</a>
-    <button class="navbtn" id="prevBtn" ${prev ? "" : "disabled"}>←</button>
-    <button class="navbtn" id="nextBtn" ${next ? "" : "disabled"}>→</button>
+    <button type="button" class="navbtn" id="swapBtn" aria-pressed="${swapped ? "true" : "false"}" aria-label="Wissel Engels en Nederlands" title="${swapped ? "Nederlands links, Engels rechts" : "Engels links, Nederlands rechts"}">EN ↔ NL</button>
+    <button type="button" class="navbtn" id="prevBtn" ${prev ? "" : "disabled"}>←</button>
+    <button type="button" class="navbtn" id="nextBtn" ${next ? "" : "disabled"}>→</button>
   `;
   const rows = (ch.paras || ch.pairs || ch.paragraphs || []).map(pairHTML).join("");
   app.innerHTML = `
@@ -166,7 +188,7 @@ async function renderChap(id, chapKey) {
       <h1>${esc(ch.title_nl || chMeta.title_nl)}</h1>
       <p class="sub">${esc(ch.title_en || chMeta.title_en)}</p>
     </section>
-    <div class="cols">
+    <div class="cols${swapped ? " swap" : ""}">
       <div class="lab">Nederlands</div>
       <div class="lab en">English</div>
       ${rows}
@@ -176,6 +198,11 @@ async function renderChap(id, chapKey) {
   $("#chapSel").onchange = (e) => { location.hash = `#/${id}/${e.target.value}`; };
   $("#prevBtn").onclick = () => { if (prev) location.hash = prev; };
   $("#nextBtn").onclick = () => { if (next) location.hash = next; };
+  $("#swapBtn").onclick = () => {
+    const nextSwap = !isSwap();
+    saveSwap(nextSwap);
+    applySwap(nextSwap);
+  };
   app.querySelectorAll(".pair").forEach((el) => {
     const on = () => {
       app.querySelectorAll(".pair.on").forEach((x) => x.classList.remove("on"));

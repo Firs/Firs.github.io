@@ -112,6 +112,19 @@ select.chap { max-width: min(52vw, 28rem); }
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 0 2rem;
 }
+/* Visual NL↔EN swap only — source order stays nl then en */
+.cols.swap {
+  direction: rtl;
+}
+.cols.swap .lab,
+.cols.swap .nl,
+.cols.swap .en {
+  direction: ltr;
+}
+.navbtn[aria-pressed="true"] {
+  background: var(--paper-2);
+  border-color: #8a9a86;
+}
 .lab {
   font-family: var(--sans);
   font-size: 0.75rem;
@@ -162,10 +175,18 @@ select.chap { max-width: min(52vw, 28rem); }
 .dropped h3 { font-family: var(--sans); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; }
 
 @media (max-width: 820px) {
-  .cols { grid-template-columns: 1fr; gap: 0; }
+  .cols { grid-template-columns: 1fr; gap: 0; direction: ltr; }
   .lab.en { display: none; }
   .pair { display: block; padding: 0.7rem 0; border-bottom: 1px dashed var(--rule); }
   .pair .nl, .pair .en { margin: 0; padding: 0.25rem 0; max-width: none; }
   .pair .en { opacity: 0.94; font-size: calc(var(--type) * 0.96); }
   .lab { position: static; }
+  .cols.swap { direction: ltr; }
+  .cols.swap > .lab:not(.en) { display: none; }
+  .cols.swap > .lab.en { display: block; }
+  .cols.swap .pair {
+    display: flex;
+    flex-direction: column;
+  }
+  .cols.swap .pair .en { order: -1; }
 }

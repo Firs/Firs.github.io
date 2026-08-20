@@ -1,0 +1,45 @@
+{
+  "id": "ethica",
+  "title_nl": "Ethica",
+  "title_en": "Ethics",
+  "author": "Baruch de Spinoza",
+  "note": "NL #15497 van Suchtelen · EN #3800 Elwes",
+  "kind": "philosophy",
+  "chapters": [
+    {
+      "id": "01",
+      "title_nl": "I. Over God",
+      "title_en": "Part I. Concerning God",
+      "file": "data/ethica/01.json",
+      "pairs": 53
+    },
+    {
+      "id": "02",
+      "title_nl": "II. Over aard en oorsprong van den geest",
+      "title_en": "Part II. Of the Nature and Origin of the Mind",
+      "file": "data/ethica/02.json",
+      "pairs": 96
+    },
+    {
+      "id": "03",
+      "title_nl": "III. Over oorsprong en aard der aandoeningen",
+      "title_en": "Part III. Of the Origin and Nature of the Emotions",
+      "file": "data/ethica/03.json",
+      "pairs": 139
+    },
+    {
+      "id": "04",
+      "title_nl": "IV. Over de menschelijke knechtschap",
+      "title_en": "Part IV. Of Human Bondage",
+      "file": "data/ethica/04.json",
+      "pairs": 127
+    },
+    {
+      "id": "05",
+      "title_nl": "V. Over de macht van het verstand",
+      "title_en": "Part V. Of the Power of the Understanding",
+      "file": "data/ethica/05.json",
+      "pairs": 50
+    }
+  ]
+}

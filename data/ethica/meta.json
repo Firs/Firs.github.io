@@ -1,0 +1,66 @@
+{
+  "title_nl": "Ethica",
+  "title_en": "Ethics",
+  "author": "Benedictus de Spinoza",
+  "kind": "pairs",
+  "attribution": "Dutch: Nico van Suchtelen — Project Gutenberg #15497 (public domain). English: R. H. M. Elwes — Project Gutenberg #3800 (public domain).",
+  "gutenberg": {
+    "nl": 15497,
+    "en": 3800
+  },
+  "translator_nl": "Nico van Suchtelen",
+  "translator_en": "R. H. M. Elwes",
+  "id": "ethica",
+  "chapters": [
+    {
+      "i": 0,
+      "id": "01",
+      "file": "01.json",
+      "title_nl": "Eerste deel — Over God",
+      "title_en": "Part I — Concerning God",
+      "n": 254,
+      "pairs": 254
+    },
+    {
+      "i": 1,
+      "id": "02",
+      "file": "02.json",
+      "title_nl": "Tweede deel — Over de aard en de oorsprong van den geest",
+      "title_en": "Part II — Of the Nature and Origin of the Mind",
+      "n": 325,
+      "pairs": 325
+    },
+    {
+      "i": 2,
+      "id": "03",
+      "file": "03.json",
+      "title_nl": "Derde deel — Over de oorsprong en de aard der aandoeningen",
+      "title_en": "Part III — On the Origin and Nature of the Emotions",
+      "n": 414,
+      "pairs": 414
+    },
+    {
+      "i": 3,
+      "id": "04",
+      "file": "04.json",
+      "title_nl": "Vierde deel — Over de menschelijke knechtschap",
+      "title_en": "Part IV — Of Human Bondage",
+      "n": 401,
+      "pairs": 401
+    },
+    {
+      "i": 4,
+      "id": "05",
+      "file": "05.json",
+      "title_nl": "Vijfde deel — Over de macht van het verstand",
+      "title_en": "Part V — Of the Power of the Understanding",
+      "n": 198,
+      "pairs": 198
+    }
+  ],
+  "nl_words": 90757,
+  "en_words": 87893,
+  "words_nl": 90757,
+  "words_en": 87893,
+  "license": "Dutch: Nico van Suchtelen — Project Gutenberg #15497 (public domain). English: R. H. M. Elwes — Project Gutenberg #3800 (public domain)."
+}

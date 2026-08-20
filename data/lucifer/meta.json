@@ -1,0 +1,65 @@
+{
+  "title_nl": "Lucifer",
+  "title_en": "Lucifer",
+  "author": "Joost van den Vondel",
+  "kind": "pairs",
+  "attribution": "Dutch: Lucifer — Project Gutenberg #17076 (public domain). English: Leonard Charles van Noppen, 1898 — Project Gutenberg #37659 (public domain).",
+  "gutenberg": {
+    "nl": 17076,
+    "en": 37659
+  },
+  "translator_en": "Leonard Charles van Noppen (1898)",
+  "id": "lucifer",
+  "chapters": [
+    {
+      "i": 0,
+      "id": "01",
+      "file": "01.json",
+      "title_nl": "Eerste bedrijf",
+      "title_en": "Act I",
+      "n": 61,
+      "pairs": 61
+    },
+    {
+      "i": 1,
+      "id": "02",
+      "file": "02.json",
+      "title_nl": "Tweede bedrijf",
+      "title_en": "Act II",
+      "n": 75,
+      "pairs": 75
+    },
+    {
+      "i": 2,
+      "id": "03",
+      "file": "03.json",
+      "title_nl": "Derde bedrijf",
+      "title_en": "Act III",
+      "n": 109,
+      "pairs": 109
+    },
+    {
+      "i": 3,
+      "id": "04",
+      "file": "04.json",
+      "title_nl": "Vierde bedrijf",
+      "title_en": "Act IV",
+      "n": 65,
+      "pairs": 65
+    },
+    {
+      "i": 4,
+      "id": "05",
+      "file": "05.json",
+      "title_nl": "Vijfde bedrijf",
+      "title_en": "Act V",
+      "n": 87,
+      "pairs": 87
+    }
+  ],
+  "nl_words": 23229,
+  "en_words": 20921,
+  "words_nl": 23229,
+  "words_en": 20921,
+  "license": "Dutch: Lucifer — Project Gutenberg #17076 (public domain). English: Leonard Charles van Noppen, 1898 — Project Gutenberg #37659 (public domain)."
+}

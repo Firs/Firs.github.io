@@ -1,0 +1,199 @@
+{
+  "title_nl": "Robinson Crusoe",
+  "title_en": "Robinson Crusoe",
+  "author": "Daniel Defoe",
+  "kind": "pairs",
+  "attribution": "Dutch: Het leven en de lotgevallen van Robinson Crusoe, vol. 1 — Project Gutenberg #41427 (public domain). English: Project Gutenberg #521 (public domain). Volume 2 omitted.",
+  "gutenberg": {
+    "nl": 41427,
+    "en": 521
+  },
+  "id": "robinson-crusoe",
+  "chapters": [
+    {
+      "i": 0,
+      "id": "01",
+      "file": "01.json",
+      "title_nl": "Begin",
+      "title_en": "Start in Life",
+      "n": 70,
+      "pairs": 70
+    },
+    {
+      "i": 1,
+      "id": "02",
+      "file": "02.json",
+      "title_nl": "Slavernij en ontsnapping",
+      "title_en": "Slavery and Escape",
+      "n": 78,
+      "pairs": 78
+    },
+    {
+      "i": 2,
+      "id": "03",
+      "file": "03.json",
+      "title_nl": "Schipbreuk",
+      "title_en": "Wrecked on a Desert Island",
+      "n": 80,
+      "pairs": 80
+    },
+    {
+      "i": 3,
+      "id": "04",
+      "file": "04.json",
+      "title_nl": "Eerste weken",
+      "title_en": "First Weeks on the Island",
+      "n": 80,
+      "pairs": 80
+    },
+    {
+      "i": 4,
+      "id": "05",
+      "file": "05.json",
+      "title_nl": "Huis en journaal",
+      "title_en": "Builds a House — The Journal",
+      "n": 70,
+      "pairs": 70
+    },
+    {
+      "i": 5,
+      "id": "06",
+      "file": "06.json",
+      "title_nl": "Ziekte",
+      "title_en": "Ill and Conscience-Stricken",
+      "n": 72,
+      "pairs": 72
+    },
+    {
+      "i": 6,
+      "id": "07",
+      "file": "07.json",
+      "title_nl": "Landbouw",
+      "title_en": "Agricultural Experience",
+      "n": 58,
+      "pairs": 58
+    },
+    {
+      "i": 7,
+      "id": "08",
+      "file": "08.json",
+      "title_nl": "Verkenning",
+      "title_en": "Surveys His Position",
+      "n": 66,
+      "pairs": 66
+    },
+    {
+      "i": 8,
+      "id": "09",
+      "file": "09.json",
+      "title_nl": "Een boot",
+      "title_en": "A Boat",
+      "n": 80,
+      "pairs": 80
+    },
+    {
+      "i": 9,
+      "id": "10",
+      "file": "10.json",
+      "title_nl": "Geiten",
+      "title_en": "Tames Goats",
+      "n": 69,
+      "pairs": 69
+    },
+    {
+      "i": 10,
+      "id": "11",
+      "file": "11.json",
+      "title_nl": "De voetstap",
+      "title_en": "Print of a Man’s Foot",
+      "n": 73,
+      "pairs": 73
+    },
+    {
+      "i": 11,
+      "id": "12",
+      "file": "12.json",
+      "title_nl": "Grot",
+      "title_en": "A Cave Retreat",
+      "n": 74,
+      "pairs": 74
+    },
+    {
+      "i": 12,
+      "id": "13",
+      "file": "13.json",
+      "title_nl": "Spaans wrak",
+      "title_en": "Wreck of a Spanish Ship",
+      "n": 86,
+      "pairs": 86
+    },
+    {
+      "i": 13,
+      "id": "14",
+      "file": "14.json",
+      "title_nl": "Vrijdag",
+      "title_en": "A Dream Realised",
+      "n": 70,
+      "pairs": 70
+    },
+    {
+      "i": 14,
+      "id": "15",
+      "file": "15.json",
+      "title_nl": "Vrijdags opvoeding",
+      "title_en": "Friday’s Education",
+      "n": 74,
+      "pairs": 74
+    },
+    {
+      "i": 15,
+      "id": "16",
+      "file": "16.json",
+      "title_nl": "Gevangenen",
+      "title_en": "Rescue of Prisoners",
+      "n": 78,
+      "pairs": 78
+    },
+    {
+      "i": 16,
+      "id": "17",
+      "file": "17.json",
+      "title_nl": "Muiters",
+      "title_en": "Visit of Mutineers",
+      "n": 76,
+      "pairs": 76
+    },
+    {
+      "i": 17,
+      "id": "18",
+      "file": "18.json",
+      "title_nl": "Het schip",
+      "title_en": "The Ship Recovered",
+      "n": 80,
+      "pairs": 80
+    },
+    {
+      "i": 18,
+      "id": "19",
+      "file": "19.json",
+      "title_nl": "Terug naar Engeland",
+      "title_en": "Return to England",
+      "n": 78,
+      "pairs": 78
+    },
+    {
+      "i": 19,
+      "id": "20",
+      "file": "20.json",
+      "title_nl": "Vrijdag en de beer",
+      "title_en": "Fight Between Friday and a Bear",
+      "n": 67,
+      "pairs": 67
+    }
+  ],
+  "nl_words": 101564,
+  "en_words": 120757,
+  "words_nl": 101564,
+  "words_en": 120757,
+  "license": "Dutch: Het leven en de lotgevallen van Robinson Crusoe, vol. 1 — Project Gutenberg #41427 (public domain). English: Project Gutenberg #521 (public domain). Volume 2 omitted."
+}

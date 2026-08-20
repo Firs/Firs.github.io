@@ -1,0 +1,234 @@
+{
+  "id": "stille-kracht",
+  "title_nl": "De stille kracht",
+  "title_en": "The Hidden Force",
+  "author": "Louis Couperus",
+  "note": "NL #67219 · EN #34725 Teixeira de Mattos",
+  "kind": "novel",
+  "chapters": [
+    {
+      "id": "01",
+      "title_nl": "Hoofdstuk 1.1",
+      "title_en": "Chapter One",
+      "file": "data/stille-kracht/01.json",
+      "pairs": 22
+    },
+    {
+      "id": "02",
+      "title_nl": "Hoofdstuk 1.2",
+      "title_en": "Chapter Two",
+      "file": "data/stille-kracht/02.json",
+      "pairs": 62
+    },
+    {
+      "id": "03",
+      "title_nl": "Hoofdstuk 1.3",
+      "title_en": "Chapter Three",
+      "file": "data/stille-kracht/03.json",
+      "pairs": 58
+    },
+    {
+      "id": "04",
+      "title_nl": "Hoofdstuk 1.4",
+      "title_en": "Chapter Four",
+      "file": "data/stille-kracht/04.json",
+      "pairs": 30
+    },
+    {
+      "id": "05",
+      "title_nl": "Hoofdstuk 1.5",
+      "title_en": "Chapter Five",
+      "file": "data/stille-kracht/05.json",
+      "pairs": 6
+    },
+    {
+      "id": "06",
+      "title_nl": "Hoofdstuk 1.6",
+      "title_en": "Chapter Six",
+      "file": "data/stille-kracht/06.json",
+      "pairs": 1
+    },
+    {
+      "id": "07",
+      "title_nl": "Hoofdstuk 2.1",
+      "title_en": "Chapter Seven",
+      "file": "data/stille-kracht/07.json",
+      "pairs": 6
+    },
+    {
+      "id": "08",
+      "title_nl": "Hoofdstuk 2.2",
+      "title_en": "Chapter Eight",
+      "file": "data/stille-kracht/08.json",
+      "pairs": 38
+    },
+    {
+      "id": "09",
+      "title_nl": "Hoofdstuk 2.3",
+      "title_en": "Chapter Nine",
+      "file": "data/stille-kracht/09.json",
+      "pairs": 75
+    },
+    {
+      "id": "10",
+      "title_nl": "Hoofdstuk 2.4",
+      "title_en": "Chapter Ten",
+      "file": "data/stille-kracht/10.json",
+      "pairs": 66
+    },
+    {
+      "id": "11",
+      "title_nl": "Hoofdstuk 3.1",
+      "title_en": "Chapter Eleven",
+      "file": "data/stille-kracht/11.json",
+      "pairs": 6
+    },
+    {
+      "id": "12",
+      "title_nl": "Hoofdstuk 3.2",
+      "title_en": "Chapter Twelve",
+      "file": "data/stille-kracht/12.json",
+      "pairs": 3
+    },
+    {
+      "id": "13",
+      "title_nl": "Hoofdstuk 3.3",
+      "title_en": "Chapter Thirteen",
+      "file": "data/stille-kracht/13.json",
+      "pairs": 21
+    },
+    {
+      "id": "14",
+      "title_nl": "Hoofdstuk 3.4",
+      "title_en": "Chapter Fourteen",
+      "file": "data/stille-kracht/14.json",
+      "pairs": 3
+    },
+    {
+      "id": "15",
+      "title_nl": "Hoofdstuk 3.5",
+      "title_en": "Chapter Fifteen",
+      "file": "data/stille-kracht/15.json",
+      "pairs": 27
+    },
+    {
+      "id": "16",
+      "title_nl": "Hoofdstuk 4.1",
+      "title_en": "Chapter Sixteen",
+      "file": "data/stille-kracht/16.json",
+      "pairs": 5
+    },
+    {
+      "id": "17",
+      "title_nl": "Hoofdstuk 4.2",
+      "title_en": "Chapter Seventeen",
+      "file": "data/stille-kracht/17.json",
+      "pairs": 4
+    },
+    {
+      "id": "18",
+      "title_nl": "Hoofdstuk 4.3",
+      "title_en": "Chapter Eighteen",
+      "file": "data/stille-kracht/18.json",
+      "pairs": 23
+    },
+    {
+      "id": "19",
+      "title_nl": "Hoofdstuk 4.4",
+      "title_en": "Chapter Nineteen",
+      "file": "data/stille-kracht/19.json",
+      "pairs": 10
+    },
+    {
+      "id": "20",
+      "title_nl": "Hoofdstuk 4.5",
+      "title_en": "Chapter Twenty",
+      "file": "data/stille-kracht/20.json",
+      "pairs": 13
+    },
+    {
+      "id": "21",
+      "title_nl": "Hoofdstuk 4.6",
+      "title_en": "Chapter Twenty-One",
+      "file": "data/stille-kracht/21.json",
+      "pairs": 7
+    },
+    {
+      "id": "22",
+      "title_nl": "Hoofdstuk 5.1",
+      "title_en": "Chapter Twenty-Two",
+      "file": "data/stille-kracht/22.json",
+      "pairs": 48
+    },
+    {
+      "id": "23",
+      "title_nl": "Hoofdstuk 5.2",
+      "title_en": "Chapter Twenty-Three",
+      "file": "data/stille-kracht/23.json",
+      "pairs": 57
+    },
+    {
+      "id": "24",
+      "title_nl": "Hoofdstuk 5.3",
+      "title_en": "Chapter Twenty-Four",
+      "file": "data/stille-kracht/24.json",
+      "pairs": 39
+    },
+    {
+      "id": "25",
+      "title_nl": "Hoofdstuk 6.1",
+      "title_en": "Chapter Twenty-Five",
+      "file": "data/stille-kracht/25.json",
+      "pairs": 41
+    },
+    {
+      "id": "26",
+      "title_nl": "Hoofdstuk 6.2",
+      "title_en": "Chapter Twenty-Six",
+      "file": "data/stille-kracht/26.json",
+      "pairs": 91
+    },
+    {
+      "id": "27",
+      "title_nl": "Hoofdstuk 6.3",
+      "title_en": "Chapter Twenty-Seven",
+      "file": "data/stille-kracht/27.json",
+      "pairs": 48
+    },
+    {
+      "id": "28",
+      "title_nl": "Hoofdstuk 6.4",
+      "title_en": "Chapter Twenty-Eight",
+      "file": "data/stille-kracht/28.json",
+      "pairs": 14
+    },
+    {
+      "id": "29",
+      "title_nl": "Hoofdstuk 6.5",
+      "title_en": "Chapter Twenty-Nine",
+      "file": "data/stille-kracht/29.json",
+      "pairs": 11
+    },
+    {
+      "id": "30",
+      "title_nl": "Hoofdstuk 7.1",
+      "title_en": "Chapter Thirty",
+      "file": "data/stille-kracht/30.json",
+      "pairs": 126
+    },
+    {
+      "id": "31",
+      "title_nl": "Hoofdstuk 7.2",
+      "title_en": "Chapter Thirty-One",
+      "file": "data/stille-kracht/31.json",
+      "pairs": 5
+    },
+    {
+      "id": "32",
+      "title_nl": "Hoofdstuk 7.3",
+      "title_en": "Chapter Thirty-Two",
+      "file": "data/stille-kracht/32.json",
+      "pairs": 63
+    }
+  ]
+}

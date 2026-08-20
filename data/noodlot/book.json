@@ -1,0 +1,45 @@
+{
+  "id": "noodlot",
+  "title_nl": "Noodlot",
+  "title_en": "Footsteps of Fate",
+  "author": "Louis Couperus",
+  "note": "NL #17659 · EN #34678 Clara Bell",
+  "kind": "novel",
+  "chapters": [
+    {
+      "id": "01",
+      "title_nl": "HOOFDSTUK I.",
+      "title_en": "Part I",
+      "file": "data/noodlot/01.json",
+      "pairs": 56
+    },
+    {
+      "id": "02",
+      "title_nl": "HOOFDSTUK II.",
+      "title_en": "Part Ii.",
+      "file": "data/noodlot/02.json",
+      "pairs": 106
+    },
+    {
+      "id": "03",
+      "title_nl": "HOOFDSTUK III.",
+      "title_en": "Part Iii.",
+      "file": "data/noodlot/03.json",
+      "pairs": 422
+    },
+    {
+      "id": "04",
+      "title_nl": "HOOFDSTUK IV.",
+      "title_en": "Part Iv.",
+      "file": "data/noodlot/04.json",
+      "pairs": 199
+    },
+    {
+      "id": "05",
+      "title_nl": "HOOFDSTUK V.",
+      "title_en": "Part V.",
+      "file": "data/noodlot/05.json",
+      "pairs": 126
+    }
+  ]
+}

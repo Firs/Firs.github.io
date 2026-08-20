@@ -1,0 +1,200 @@
+{
+  "title_nl": "Max Havelaar",
+  "title_en": "Max Havelaar",
+  "author": "Multatuli",
+  "kind": "pairs",
+  "attribution": "Dutch: Max Havelaar — Project Gutenberg #11024 (public domain). English: Baron Alphonse Nahuÿs, 1868 — Project Gutenberg #70128 (public domain).",
+  "gutenberg": {
+    "nl": 11024,
+    "en": 70128
+  },
+  "translator_en": "Baron Alphonse Nahuÿs (1868)",
+  "id": "max-havelaar",
+  "chapters": [
+    {
+      "i": 0,
+      "id": "01",
+      "file": "01.json",
+      "title_nl": "Hoofdstuk I",
+      "title_en": "Chapter I",
+      "n": 25,
+      "pairs": 25
+    },
+    {
+      "i": 1,
+      "id": "02",
+      "file": "02.json",
+      "title_nl": "Hoofdstuk II",
+      "title_en": "Chapter II",
+      "n": 45,
+      "pairs": 45
+    },
+    {
+      "i": 2,
+      "id": "03",
+      "file": "03.json",
+      "title_nl": "Hoofdstuk III",
+      "title_en": "Chapter III",
+      "n": 47,
+      "pairs": 47
+    },
+    {
+      "i": 3,
+      "id": "04",
+      "file": "04.json",
+      "title_nl": "Hoofdstuk IV",
+      "title_en": "Chapter IV",
+      "n": 82,
+      "pairs": 82
+    },
+    {
+      "i": 4,
+      "id": "05",
+      "file": "05.json",
+      "title_nl": "Hoofdstuk V",
+      "title_en": "Chapter V",
+      "n": 89,
+      "pairs": 89
+    },
+    {
+      "i": 5,
+      "id": "06",
+      "file": "06.json",
+      "title_nl": "Hoofdstuk VI",
+      "title_en": "Chapter VI",
+      "n": 95,
+      "pairs": 95
+    },
+    {
+      "i": 6,
+      "id": "07",
+      "file": "07.json",
+      "title_nl": "Hoofdstuk VII",
+      "title_en": "Chapter VII",
+      "n": 112,
+      "pairs": 112
+    },
+    {
+      "i": 7,
+      "id": "08",
+      "file": "08.json",
+      "title_nl": "Hoofdstuk VIII",
+      "title_en": "Chapter VIII",
+      "n": 162,
+      "pairs": 162
+    },
+    {
+      "i": 8,
+      "id": "09",
+      "file": "09.json",
+      "title_nl": "Hoofdstuk IX",
+      "title_en": "Chapter IX",
+      "n": 68,
+      "pairs": 68
+    },
+    {
+      "i": 9,
+      "id": "10",
+      "file": "10.json",
+      "title_nl": "Hoofdstuk X",
+      "title_en": "Chapter X",
+      "n": 26,
+      "pairs": 26
+    },
+    {
+      "i": 10,
+      "id": "11",
+      "file": "11.json",
+      "title_nl": "Hoofdstuk XI",
+      "title_en": "Chapter XI",
+      "n": 116,
+      "pairs": 116
+    },
+    {
+      "i": 11,
+      "id": "12",
+      "file": "12.json",
+      "title_nl": "Hoofdstuk XII",
+      "title_en": "Chapter XII",
+      "n": 65,
+      "pairs": 65
+    },
+    {
+      "i": 12,
+      "id": "13",
+      "file": "13.json",
+      "title_nl": "Hoofdstuk XIII",
+      "title_en": "Chapter XIII",
+      "n": 82,
+      "pairs": 82
+    },
+    {
+      "i": 13,
+      "id": "14",
+      "file": "14.json",
+      "title_nl": "Hoofdstuk XIV",
+      "title_en": "Chapter XIV",
+      "n": 189,
+      "pairs": 189
+    },
+    {
+      "i": 14,
+      "id": "15",
+      "file": "15.json",
+      "title_nl": "Hoofdstuk XV",
+      "title_en": "Chapter XV",
+      "n": 91,
+      "pairs": 91
+    },
+    {
+      "i": 15,
+      "id": "16",
+      "file": "16.json",
+      "title_nl": "Hoofdstuk XVI",
+      "title_en": "Chapter XVI",
+      "n": 97,
+      "pairs": 97
+    },
+    {
+      "i": 16,
+      "id": "17",
+      "file": "17.json",
+      "title_nl": "Hoofdstuk XVII",
+      "title_en": "Chapter XVII",
+      "n": 148,
+      "pairs": 148
+    },
+    {
+      "i": 17,
+      "id": "18",
+      "file": "18.json",
+      "title_nl": "Hoofdstuk XVIII",
+      "title_en": "Chapter XVIII",
+      "n": 74,
+      "pairs": 74
+    },
+    {
+      "i": 18,
+      "id": "19",
+      "file": "19.json",
+      "title_nl": "Hoofdstuk XIX",
+      "title_en": "Chapter XIX",
+      "n": 67,
+      "pairs": 67
+    },
+    {
+      "i": 19,
+      "id": "20",
+      "file": "20.json",
+      "title_nl": "Hoofdstuk XX",
+      "title_en": "Chapter XX",
+      "n": 238,
+      "pairs": 238
+    }
+  ],
+  "nl_words": 123267,
+  "en_words": 99131,
+  "words_nl": 123267,
+  "words_en": 99131,
+  "license": "Dutch: Max Havelaar — Project Gutenberg #11024 (public domain). English: Baron Alphonse Nahuÿs, 1868 — Project Gutenberg #70128 (public domain)."
+}

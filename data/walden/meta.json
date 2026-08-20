@@ -1,0 +1,181 @@
+{
+  "title_nl": "Walden",
+  "title_en": "Walden",
+  "author": "Henry David Thoreau",
+  "kind": "spans",
+  "attribution": "English: Walden, Henry David Thoreau — Project Gutenberg #205 (public domain). Dutch: study rendering for this reader (not a published translation).",
+  "gutenberg": {
+    "en": 205
+  },
+  "p18_nl_words": 215,
+  "id": "walden",
+  "chapters": [
+    {
+      "i": 0,
+      "id": "economy",
+      "file": "01.json",
+      "title_nl": "Economie",
+      "title_en": "Economy",
+      "n": 433,
+      "pairs": 433
+    },
+    {
+      "i": 1,
+      "id": "where_i_lived",
+      "file": "02.json",
+      "title_nl": "Waar ik woonde, en waarvoor ik leefde",
+      "title_en": "Where I Lived, and What I Lived For",
+      "n": 99,
+      "pairs": 99
+    },
+    {
+      "i": 2,
+      "id": "reading",
+      "file": "03.json",
+      "title_nl": "Lezen",
+      "title_en": "Reading",
+      "n": 61,
+      "pairs": 61
+    },
+    {
+      "i": 3,
+      "id": "sounds",
+      "file": "04.json",
+      "title_nl": "Geluiden",
+      "title_en": "Sounds",
+      "n": 94,
+      "pairs": 94
+    },
+    {
+      "i": 4,
+      "id": "solitude",
+      "file": "05.json",
+      "title_nl": "Eenzaamheid",
+      "title_en": "Solitude",
+      "n": 60,
+      "pairs": 60
+    },
+    {
+      "i": 5,
+      "id": "visitors",
+      "file": "06.json",
+      "title_nl": "Bezoekers",
+      "title_en": "Visitors",
+      "n": 88,
+      "pairs": 88
+    },
+    {
+      "i": 6,
+      "id": "bean_field",
+      "file": "07.json",
+      "title_nl": "Het bonenveld",
+      "title_en": "The Bean-Field",
+      "n": 65,
+      "pairs": 65
+    },
+    {
+      "i": 7,
+      "id": "village",
+      "file": "08.json",
+      "title_nl": "Het dorp",
+      "title_en": "The Village",
+      "n": 34,
+      "pairs": 34
+    },
+    {
+      "i": 8,
+      "id": "ponds",
+      "file": "09.json",
+      "title_nl": "De vijvers",
+      "title_en": "The Ponds",
+      "n": 154,
+      "pairs": 154
+    },
+    {
+      "i": 9,
+      "id": "baker_farm",
+      "file": "10.json",
+      "title_nl": "Baker Farm",
+      "title_en": "Baker Farm",
+      "n": 39,
+      "pairs": 39
+    },
+    {
+      "i": 10,
+      "id": "higher_laws",
+      "file": "11.json",
+      "title_nl": "Hogere wetten",
+      "title_en": "Higher Laws",
+      "n": 67,
+      "pairs": 67
+    },
+    {
+      "i": 11,
+      "id": "brute_neighbors",
+      "file": "12.json",
+      "title_nl": "Beestachtige buren",
+      "title_en": "Brute Neighbors",
+      "n": 74,
+      "pairs": 74
+    },
+    {
+      "i": 12,
+      "id": "house_warming",
+      "file": "13.json",
+      "title_nl": "Huiswarming",
+      "title_en": "House-Warming",
+      "n": 89,
+      "pairs": 89
+    },
+    {
+      "i": 13,
+      "id": "former_inhabitants",
+      "file": "14.json",
+      "title_nl": "Voormalige bewoners en wintergasten",
+      "title_en": "Former Inhabitants and Winter Visitors",
+      "n": 81,
+      "pairs": 81
+    },
+    {
+      "i": 14,
+      "id": "winter_animals",
+      "file": "15.json",
+      "title_nl": "Winterdieren",
+      "title_en": "Winter Animals",
+      "n": 55,
+      "pairs": 55
+    },
+    {
+      "i": 15,
+      "id": "pond_in_winter",
+      "file": "16.json",
+      "title_nl": "De vijver in de winter",
+      "title_en": "The Pond in Winter",
+      "n": 86,
+      "pairs": 86
+    },
+    {
+      "i": 16,
+      "id": "spring",
+      "file": "17.json",
+      "title_nl": "Lente",
+      "title_en": "Spring",
+      "n": 113,
+      "pairs": 113
+    },
+    {
+      "i": 17,
+      "id": "conclusion",
+      "file": "18.json",
+      "title_nl": "Besluit",
+      "title_en": "Conclusion",
+      "n": 78,
+      "pairs": 78
+    }
+  ],
+  "nl_words": 110232,
+  "en_words": 106351,
+  "words_nl": 110232,
+  "words_en": 106351,
+  "license": "English: Walden, Henry David Thoreau — Project Gutenberg #205 (public domain). Dutch: study rendering for this reader (not a published translation)."
+}

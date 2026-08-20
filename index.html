@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f1e8">
+  <title>Nede — NL ↔ EN</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#/" id="brand">Nede</a>
+    <div class="top-mid" id="topMid"></div>
+    <div class="top-end" id="topEnd"></div>
+  </header>
+  <main id="app"></main>
+  <footer class="site-foot" id="siteFoot">
+    <p>Statische lezer. Geen accounts, geen server, geen tracking. Publiek domein tenzij anders vermeld.</p>
+  </footer>
+  <script>
+    window.NEDE_LOAD = function (obj) { window.__NEDE_PENDING__ = obj; };
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>

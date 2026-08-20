@@ -1,0 +1,150 @@
+{
+  "id": "robinson-crusoe",
+  "title_nl": "Robinson Crusoe",
+  "title_en": "Robinson Crusoe",
+  "author": "Daniel Defoe",
+  "note": "Deel 1 · NL #41427 (1843, PD) · EN #521",
+  "kind": "novel",
+  "chapters": [
+    {
+      "id": "01",
+      "title_nl": "Hoofdstuk 1",
+      "title_en": "CHAPTER I. START IN LIFE",
+      "file": "data/robinson-crusoe/01.json",
+      "pairs": 24
+    },
+    {
+      "id": "02",
+      "title_nl": "Hoofdstuk 2",
+      "title_en": "CHAPTER II. SLAVERY AND ESCAPE",
+      "file": "data/robinson-crusoe/02.json",
+      "pairs": 32
+    },
+    {
+      "id": "03",
+      "title_nl": "Hoofdstuk 3",
+      "title_en": "CHAPTER III. WRECKED ON A DESERT ISLAND",
+      "file": "data/robinson-crusoe/03.json",
+      "pairs": 47
+    },
+    {
+      "id": "04",
+      "title_nl": "Hoofdstuk 4",
+      "title_en": "CHAPTER IV. FIRST WEEKS ON THE ISLAND",
+      "file": "data/robinson-crusoe/04.json",
+      "pairs": 64
+    },
+    {
+      "id": "05",
+      "title_nl": "Hoofdstuk 5",
+      "title_en": "CHAPTER V. BUILDS A HOUSE—THE JOURNAL",
+      "file": "data/robinson-crusoe/05.json",
+      "pairs": 52
+    },
+    {
+      "id": "06",
+      "title_nl": "Hoofdstuk 6",
+      "title_en": "CHAPTER VI. ILL AND CONSCIENCE-STRICKEN",
+      "file": "data/robinson-crusoe/06.json",
+      "pairs": 39
+    },
+    {
+      "id": "07",
+      "title_nl": "Hoofdstuk 7",
+      "title_en": "CHAPTER VII. AGRICULTURAL EXPERIENCE",
+      "file": "data/robinson-crusoe/07.json",
+      "pairs": 17
+    },
+    {
+      "id": "08",
+      "title_nl": "Hoofdstuk 8",
+      "title_en": "CHAPTER VIII. SURVEYS HIS POSITION",
+      "file": "data/robinson-crusoe/08.json",
+      "pairs": 27
+    },
+    {
+      "id": "09",
+      "title_nl": "Hoofdstuk 9",
+      "title_en": "CHAPTER IX. A BOAT",
+      "file": "data/robinson-crusoe/09.json",
+      "pairs": 41
+    },
+    {
+      "id": "10",
+      "title_nl": "Hoofdstuk 10",
+      "title_en": "CHAPTER X. TAMES GOATS",
+      "file": "data/robinson-crusoe/10.json",
+      "pairs": 27
+    },
+    {
+      "id": "11",
+      "title_nl": "Hoofdstuk 11",
+      "title_en": "CHAPTER XI. FINDS PRINT OF MAN’S FOOT ON THE SAND",
+      "file": "data/robinson-crusoe/11.json",
+      "pairs": 27
+    },
+    {
+      "id": "12",
+      "title_nl": "Hoofdstuk 12",
+      "title_en": "CHAPTER XII. A CAVE RETREAT",
+      "file": "data/robinson-crusoe/12.json",
+      "pairs": 22
+    },
+    {
+      "id": "13",
+      "title_nl": "Hoofdstuk 13",
+      "title_en": "CHAPTER XIII. WRECK OF A SPANISH SHIP",
+      "file": "data/robinson-crusoe/13.json",
+      "pairs": 17
+    },
+    {
+      "id": "14",
+      "title_nl": "Hoofdstuk 14",
+      "title_en": "CHAPTER XIV. A DREAM REALISED",
+      "file": "data/robinson-crusoe/14.json",
+      "pairs": 19
+    },
+    {
+      "id": "15",
+      "title_nl": "Hoofdstuk 15",
+      "title_en": "CHAPTER XV. FRIDAY’S EDUCATION",
+      "file": "data/robinson-crusoe/15.json",
+      "pairs": 26
+    },
+    {
+      "id": "16",
+      "title_nl": "Hoofdstuk 16",
+      "title_en": "CHAPTER XVI. RESCUE OF PRISONERS FROM CANNIBALS",
+      "file": "data/robinson-crusoe/16.json",
+      "pairs": 23
+    },
+    {
+      "id": "17",
+      "title_nl": "Hoofdstuk 17",
+      "title_en": "CHAPTER XVII. VISIT OF MUTINEERS",
+      "file": "data/robinson-crusoe/17.json",
+      "pairs": 25
+    },
+    {
+      "id": "18",
+      "title_nl": "Hoofdstuk 18",
+      "title_en": "CHAPTER XVIII. THE SHIP RECOVERED",
+      "file": "data/robinson-crusoe/18.json",
+      "pairs": 27
+    },
+    {
+      "id": "19",
+      "title_nl": "Hoofdstuk 19",
+      "title_en": "CHAPTER XIX. RETURN TO ENGLAND",
+      "file": "data/robinson-crusoe/19.json",
+      "pairs": 26
+    },
+    {
+      "id": "20",
+      "title_nl": "Hoofdstuk 20",
+      "title_en": "CHAPTER XX. FIGHT BETWEEN FRIDAY AND A BEAR",
+      "file": "data/robinson-crusoe/20.json",
+      "pairs": 20
+    }
+  ]
+}

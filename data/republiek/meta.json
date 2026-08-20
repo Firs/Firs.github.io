@@ -1,0 +1,111 @@
+{
+  "id": "republiek",
+  "title_nl": "De republiek",
+  "title_en": "The Republic",
+  "author": "Plato",
+  "kind": "pairs",
+  "attribution": "Dutch: Dionys Burger, 1849 — Project Gutenberg #70511 (public domain). English: Benjamin Jowett — Project Gutenberg #1497 (public domain).",
+  "license": "Dutch: Dionys Burger, 1849 — Project Gutenberg #70511 (public domain). English: Benjamin Jowett — Project Gutenberg #1497 (public domain).",
+  "gutenberg": {
+    "nl": 70511,
+    "en": 1497
+  },
+  "translator_nl": "Dionys Burger (1849)",
+  "translator_en": "Benjamin Jowett",
+  "chapters": [
+    {
+      "i": 0,
+      "id": "01",
+      "file": "01.json",
+      "title_nl": "Eerste boek",
+      "title_en": "Book I",
+      "n": 174,
+      "pairs": 174
+    },
+    {
+      "i": 1,
+      "id": "02",
+      "file": "02.json",
+      "title_nl": "Tweede boek",
+      "title_en": "Book II",
+      "n": 143,
+      "pairs": 143
+    },
+    {
+      "i": 2,
+      "id": "03",
+      "file": "03.json",
+      "title_nl": "Derde boek",
+      "title_en": "Book III",
+      "n": 135,
+      "pairs": 135
+    },
+    {
+      "i": 3,
+      "id": "04",
+      "file": "04.json",
+      "title_nl": "Vierde boek",
+      "title_en": "Book IV",
+      "n": 108,
+      "pairs": 108
+    },
+    {
+      "i": 4,
+      "id": "05",
+      "file": "05.json",
+      "title_nl": "Vijfde boek",
+      "title_en": "Book V",
+      "n": 125,
+      "pairs": 125
+    },
+    {
+      "i": 5,
+      "id": "06",
+      "file": "06.json",
+      "title_nl": "Zesde boek",
+      "title_en": "Book VI",
+      "n": 110,
+      "pairs": 110
+    },
+    {
+      "i": 6,
+      "id": "07",
+      "file": "07.json",
+      "title_nl": "Zevende boek",
+      "title_en": "Book VII",
+      "n": 107,
+      "pairs": 107
+    },
+    {
+      "i": 7,
+      "id": "08",
+      "file": "08.json",
+      "title_nl": "Achtste boek",
+      "title_en": "Book VIII",
+      "n": 79,
+      "pairs": 79
+    },
+    {
+      "i": 8,
+      "id": "09",
+      "file": "09.json",
+      "title_nl": "Negende boek",
+      "title_en": "Book IX",
+      "n": 54,
+      "pairs": 54
+    },
+    {
+      "i": 9,
+      "id": "10",
+      "file": "10.json",
+      "title_nl": "Tiende boek",
+      "title_en": "Book X",
+      "n": 165,
+      "pairs": 165
+    }
+  ],
+  "nl_words": 106007,
+  "en_words": 118264,
+  "words_nl": 106007,
+  "words_en": 118264
+}
